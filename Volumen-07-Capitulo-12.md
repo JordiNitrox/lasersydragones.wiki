@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-07-Capitulo-11) | [📚 Volumen 7](Volumen-07) | [Capítulo 13 ➡️](Volumen-07-Capitulo-13)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-07-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 13** ➡️](Volumen-07-Capitulo-13)
+
+</div>
 
 ---
 
@@ -185,9 +187,11 @@ En el corazón de la nave espacial, mientras el vacío de la Diáspora se desliz
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-07-Capitulo-11) | [📚 Volumen 7](Volumen-07) | [Capítulo 13 ➡️](Volumen-07-Capitulo-13)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-07-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 13** ➡️](Volumen-07-Capitulo-13)
+
+</div>
 
 ---
 

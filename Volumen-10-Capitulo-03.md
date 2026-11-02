@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-10-Capitulo-02) | [📚 Volumen 10](Volumen-10) | [Capítulo 4 ➡️](Volumen-10-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-10-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-10-Capitulo-04)
+
+</div>
 
 ---
 
@@ -119,9 +121,11 @@ Nómina asintió, sonriendo con ternura mientras acariciaba el hombro de su comp
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-10-Capitulo-02) | [📚 Volumen 10](Volumen-10) | [Capítulo 4 ➡️](Volumen-10-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-10-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-10-Capitulo-04)
+
+</div>
 
 ---
 

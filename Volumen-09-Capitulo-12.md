@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-09-Capitulo-11) | [📚 Volumen 9](Volumen-09) | [Glosario y Personajes ➡️](Volumen-09-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-09-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-09-Glosario)
+
+</div>
 
 ---
 
@@ -292,9 +294,11 @@ La nave desapareció en el abismo hiperespacial, dejando atrás el planeta Eox, 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-09-Capitulo-11) | [📚 Volumen 9](Volumen-09) | [Glosario y Personajes ➡️](Volumen-09-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-09-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-09-Glosario)
+
+</div>
 
 ---
 

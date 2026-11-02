@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-02-Prologo) | [📚 Volumen 2](Volumen-02) | [Capítulo 2 ➡️](Volumen-02-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-02-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-02-Capitulo-02)
+
+</div>
 
 ---
 
@@ -132,9 +134,11 @@ Benrey se dejó caer de espaldas en el mullido sillón de la recepción, soltand
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-02-Prologo) | [📚 Volumen 2](Volumen-02) | [Capítulo 2 ➡️](Volumen-02-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-02-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-02-Capitulo-02)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-12-Capitulo-03) | [📚 Volumen 12](Volumen-12) | [Capítulo 5 ➡️](Volumen-12-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-12-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-12-Capitulo-05)
+
+</div>
 
 ---
 
@@ -96,9 +98,11 @@ Un destello de magnesio puro y una onda sónica atronadora envolvieron la entrad
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-12-Capitulo-03) | [📚 Volumen 12](Volumen-12) | [Capítulo 5 ➡️](Volumen-12-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-12-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-12-Capitulo-05)
+
+</div>
 
 ---
 

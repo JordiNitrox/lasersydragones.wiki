@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-09-Capitulo-10) | [📚 Volumen 9](Volumen-09) | [Capítulo 12 ➡️](Volumen-09-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-09-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-09-Capitulo-12)
+
+</div>
 
 ---
 
@@ -124,9 +126,11 @@ La verdad estaba en sus manos. Pero el precio por haberla arrancado de las entra
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-09-Capitulo-10) | [📚 Volumen 9](Volumen-09) | [Capítulo 12 ➡️](Volumen-09-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-09-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-09-Capitulo-12)
+
+</div>
 
 ---
 

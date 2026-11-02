@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-11-Capitulo-03) | [📚 Volumen 11](Volumen-11) | [Capítulo 5 ➡️](Volumen-11-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-11-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-11-Capitulo-05)
+
+</div>
 
 ---
 
@@ -104,9 +106,11 @@ Triel miró el trazado de la pista, sintiendo la adrenalina correr por sus venas
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-11-Capitulo-03) | [📚 Volumen 11](Volumen-11) | [Capítulo 5 ➡️](Volumen-11-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-11-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-11-Capitulo-05)
+
+</div>
 
 ---
 

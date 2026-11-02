@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-08-Nota-Editorial) | [📚 Volumen 8](Volumen-08) | [Capítulo 1 ➡️](Volumen-08-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-08-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-08-Capitulo-01)
+
+</div>
 
 ---
 
@@ -36,9 +38,11 @@ Las tumbas de Eox estaban a punto de abrir sus puertas. Y no todos los que cruza
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-08-Nota-Editorial) | [📚 Volumen 8](Volumen-08) | [Capítulo 1 ➡️](Volumen-08-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-08-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-08-Capitulo-01)
+
+</div>
 
 ---
 

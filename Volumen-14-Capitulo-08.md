@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-14-Capitulo-07) | [📚 Volumen 14](Volumen-14) | [Capítulo 9 ➡️](Volumen-14-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-14-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-14-Capitulo-09)
+
+</div>
 
 ---
 
@@ -110,9 +112,11 @@ Benrey apretó las mandíbulas, sintiendo un escalofrío helado en la espina dor
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-14-Capitulo-07) | [📚 Volumen 14](Volumen-14) | [Capítulo 9 ➡️](Volumen-14-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-14-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-14-Capitulo-09)
+
+</div>
 
 ---
 

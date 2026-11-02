@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-11-Capitulo-08) | [📚 Volumen 11](Volumen-11) | [Capítulo 10 ➡️](Volumen-11-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-11-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-11-Capitulo-10)
+
+</div>
 
 ---
 
@@ -88,9 +90,11 @@ Al final del túnel brillaba una luz blanca y pura: la compuerta de salida hacia
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-11-Capitulo-08) | [📚 Volumen 11](Volumen-11) | [Capítulo 10 ➡️](Volumen-11-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-11-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-11-Capitulo-10)
+
+</div>
 
 ---
 

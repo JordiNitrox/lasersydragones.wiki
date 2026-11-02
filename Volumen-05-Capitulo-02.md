@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-05-Capitulo-01) | [📚 Volumen 5](Volumen-05) | [Capítulo 3 ➡️](Volumen-05-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-05-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-05-Capitulo-03)
+
+</div>
 
 ---
 
@@ -94,9 +96,11 @@ Benrey recargó su arma con un chasquido metálico y miró hacia la espesura que
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-05-Capitulo-01) | [📚 Volumen 5](Volumen-05) | [Capítulo 3 ➡️](Volumen-05-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-05-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-05-Capitulo-03)
+
+</div>
 
 ---
 

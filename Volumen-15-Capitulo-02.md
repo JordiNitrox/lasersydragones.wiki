@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-15-Capitulo-01) | [📚 Volumen 15](Volumen-15) | [Capítulo 3 ➡️](Volumen-15-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-15-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-15-Capitulo-03)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Audiencia con el líder kishalo. Benrey despliega diplomacia para disipar los te
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-15-Capitulo-01) | [📚 Volumen 15](Volumen-15) | [Capítulo 3 ➡️](Volumen-15-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-15-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-15-Capitulo-03)
+
+</div>
 
 ---
 

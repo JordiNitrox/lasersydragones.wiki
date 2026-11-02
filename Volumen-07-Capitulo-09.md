@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-07-Capitulo-08) | [📚 Volumen 7](Volumen-07) | [Capítulo 10 ➡️](Volumen-07-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-07-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-07-Capitulo-10)
+
+</div>
 
 ---
 
@@ -210,9 +212,11 @@ Triel respiró hondo, bajó su rifle y contempló los monitores de la consola ce
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-07-Capitulo-08) | [📚 Volumen 7](Volumen-07) | [Capítulo 10 ➡️](Volumen-07-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-07-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-07-Capitulo-10)
+
+</div>
 
 ---
 

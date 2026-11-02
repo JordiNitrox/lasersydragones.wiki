@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-07-Capitulo-06) | [📚 Volumen 7](Volumen-07) | [Capítulo 8 ➡️](Volumen-07-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-07-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-07-Capitulo-08)
+
+</div>
 
 ---
 
@@ -132,9 +134,11 @@ Triel ajustó la linterna de su casco y miró a sus compañeros:
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-07-Capitulo-06) | [📚 Volumen 7](Volumen-07) | [Capítulo 8 ➡️](Volumen-07-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-07-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-07-Capitulo-08)
+
+</div>
 
 ---
 

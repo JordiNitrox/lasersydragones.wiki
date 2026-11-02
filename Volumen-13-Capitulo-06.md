@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-13-Capitulo-05) | [📚 Volumen 13](Volumen-13) | [Capítulo 7 ➡️](Volumen-13-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-13-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-13-Capitulo-07)
+
+</div>
 
 ---
 
@@ -102,9 +104,11 @@ El duelo fratricida entre las dos androides estaba a punto de desatarse en las e
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-13-Capitulo-05) | [📚 Volumen 13](Volumen-13) | [Capítulo 7 ➡️](Volumen-13-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-13-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-13-Capitulo-07)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-06-Capitulo-01) | [📚 Volumen 6](Volumen-06) | [Capítulo 3 ➡️](Volumen-06-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-06-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-06-Capitulo-03)
+
+</div>
 
 ---
 
@@ -78,9 +80,11 @@ Sin embargo, en el suelo de piedra del islote, y sobre las perneras del uniforme
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-06-Capitulo-01) | [📚 Volumen 6](Volumen-06) | [Capítulo 3 ➡️](Volumen-06-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-06-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-06-Capitulo-03)
+
+</div>
 
 ---
 

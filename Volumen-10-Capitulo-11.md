@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-10-Capitulo-10) | [📚 Volumen 10](Volumen-10) | [Capítulo 12 ➡️](Volumen-10-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-10-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-10-Capitulo-12)
+
+</div>
 
 ---
 
@@ -104,9 +106,11 @@ Triel sonrió suavemente, acariciando la palanca de mandos de su querida nave:
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-10-Capitulo-10) | [📚 Volumen 10](Volumen-10) | [Capítulo 12 ➡️](Volumen-10-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-10-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-10-Capitulo-12)
+
+</div>
 
 ---
 

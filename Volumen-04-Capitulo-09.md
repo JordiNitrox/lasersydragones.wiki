@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-04-Capitulo-08) | [📚 Volumen 4](Volumen-04) | [Capítulo 10 ➡️](Volumen-04-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-04-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-04-Capitulo-10)
+
+</div>
 
 ---
 
@@ -130,9 +132,11 @@ Dentro del coche, el silencio solo estaba roto por los jadeos de Sophie Ren, el 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-04-Capitulo-08) | [📚 Volumen 4](Volumen-04) | [Capítulo 10 ➡️](Volumen-04-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-04-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-04-Capitulo-10)
+
+</div>
 
 ---
 

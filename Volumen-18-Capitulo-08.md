@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-18-Capitulo-07) | [📚 Volumen 18](Volumen-18) | [Capítulo 9 ➡️](Volumen-18-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-18-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-18-Capitulo-09)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Confrontación holográfica con Null-9. La líder rebelde desafía a A.Xel a un 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-18-Capitulo-07) | [📚 Volumen 18](Volumen-18) | [Capítulo 9 ➡️](Volumen-18-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-18-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-18-Capitulo-09)
+
+</div>
 
 ---
 

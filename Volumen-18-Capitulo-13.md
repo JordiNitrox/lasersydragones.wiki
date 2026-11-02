@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-18-Capitulo-12) | [📚 Volumen 18](Volumen-18) | [Glosario y Personajes ➡️](Volumen-18-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-18-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-18-Glosario)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Llegada al umbral de la Treceava Puerta. Frente a ellos se alza la estructura es
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-18-Capitulo-12) | [📚 Volumen 18](Volumen-18) | [Glosario y Personajes ➡️](Volumen-18-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-18-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-18-Glosario)
+
+</div>
 
 ---
 

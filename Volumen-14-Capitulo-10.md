@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-14-Capitulo-09) | [📚 Volumen 14](Volumen-14) | [Capítulo 11 ➡️](Volumen-14-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-14-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-14-Capitulo-11)
+
+</div>
 
 ---
 
@@ -106,9 +108,11 @@ Benrey asintió, mirando hacia las pesadas compuertas acorazadas que conducían 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-14-Capitulo-09) | [📚 Volumen 14](Volumen-14) | [Capítulo 11 ➡️](Volumen-14-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-14-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-14-Capitulo-11)
+
+</div>
 
 ---
 

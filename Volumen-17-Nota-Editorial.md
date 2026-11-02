@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 17](Volumen-17) | [Capítulo 1 ➡️](Volumen-17-Capitulo-01)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 17**](Volumen-17) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-17-Capitulo-01)
+
+</div>
 
 ---
 
@@ -24,9 +26,11 @@
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 17](Volumen-17) | [Capítulo 1 ➡️](Volumen-17-Capitulo-01)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 17**](Volumen-17) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-17-Capitulo-01)
+
+</div>
 
 ---
 

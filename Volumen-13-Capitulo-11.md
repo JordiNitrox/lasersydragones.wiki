@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-13-Capitulo-10) | [📚 Volumen 13](Volumen-13) | [Capítulo 12 ➡️](Volumen-13-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-13-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-13-Capitulo-12)
+
+</div>
 
 ---
 
@@ -110,9 +112,11 @@ El juicio final de Benrey había llegado.
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-13-Capitulo-10) | [📚 Volumen 13](Volumen-13) | [Capítulo 12 ➡️](Volumen-13-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-13-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-13-Capitulo-12)
+
+</div>
 
 ---
 

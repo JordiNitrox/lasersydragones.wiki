@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-07-Capitulo-02) | [📚 Volumen 7](Volumen-07) | [Capítulo 4 ➡️](Volumen-07-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-07-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-07-Capitulo-04)
+
+</div>
 
 ---
 
@@ -173,9 +175,11 @@ Triel sonrió y miró a sus compañeros con complicidad:
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-07-Capitulo-02) | [📚 Volumen 7](Volumen-07) | [Capítulo 4 ➡️](Volumen-07-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-07-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-07-Capitulo-04)
+
+</div>
 
 ---
 

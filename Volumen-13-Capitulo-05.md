@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-13-Capitulo-04) | [📚 Volumen 13](Volumen-13) | [Capítulo 6 ➡️](Volumen-13-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-13-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-13-Capitulo-06)
+
+</div>
 
 ---
 
@@ -104,9 +106,11 @@ A.Xel tomó la delantera en el túnel, con sus cuchillas preparadas y sus ojos t
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-13-Capitulo-04) | [📚 Volumen 13](Volumen-13) | [Capítulo 6 ➡️](Volumen-13-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-13-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-13-Capitulo-06)
+
+</div>
 
 ---
 

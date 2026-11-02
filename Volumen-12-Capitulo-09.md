@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-12-Capitulo-08) | [📚 Volumen 12](Volumen-12) | [Capítulo 10 ➡️](Volumen-12-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-12-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-12-Capitulo-10)
+
+</div>
 
 ---
 
@@ -86,9 +88,11 @@ Cuando la última esquirla cayó al suelo, la androide se desplomó de rodillas 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-12-Capitulo-08) | [📚 Volumen 12](Volumen-12) | [Capítulo 10 ➡️](Volumen-12-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-12-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-12-Capitulo-10)
+
+</div>
 
 ---
 

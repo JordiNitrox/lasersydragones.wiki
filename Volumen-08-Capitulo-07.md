@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-08-Capitulo-06) | [📚 Volumen 8](Volumen-08) | [Capítulo 8 ➡️](Volumen-08-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-08-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-08-Capitulo-08)
+
+</div>
 
 ---
 
@@ -184,9 +186,11 @@ Benrey tragó saliva, forzó una sonrisa torcida hacia la holocámara flotante q
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-08-Capitulo-06) | [📚 Volumen 8](Volumen-08) | [Capítulo 8 ➡️](Volumen-08-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-08-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-08-Capitulo-08)
+
+</div>
 
 ---
 

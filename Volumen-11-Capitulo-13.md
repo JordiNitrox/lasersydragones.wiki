@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-11-Capitulo-12) | [📚 Volumen 11](Volumen-11) | [Glosario y Personajes ➡️](Volumen-11-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-11-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-11-Glosario)
+
+</div>
 
 ---
 
@@ -126,9 +128,11 @@ La nave de sus amigos partía hacia la oscuridad del abismo. Pero en el corazón
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-11-Capitulo-12) | [📚 Volumen 11](Volumen-11) | [Glosario y Personajes ➡️](Volumen-11-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-11-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-11-Glosario)
+
+</div>
 
 ---
 

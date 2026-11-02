@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-16-Capitulo-05) | [📚 Volumen 16](Volumen-16) | [Capítulo 7 ➡️](Volumen-16-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-16-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-16-Capitulo-07)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Debate sobre la visión. La tripulación comprende que el tiempo en la Deriva no
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-16-Capitulo-05) | [📚 Volumen 16](Volumen-16) | [Capítulo 7 ➡️](Volumen-16-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-16-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-16-Capitulo-07)
+
+</div>
 
 ---
 

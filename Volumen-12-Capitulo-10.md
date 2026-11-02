@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-12-Capitulo-09) | [📚 Volumen 12](Volumen-12) | [Capítulo 11 ➡️](Volumen-12-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-12-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-12-Capitulo-11)
+
+</div>
 
 ---
 
@@ -94,9 +96,11 @@ Benrey cayó de espaldas sobre el suelo de rejilla, jadeando como si acabara de 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-12-Capitulo-09) | [📚 Volumen 12](Volumen-12) | [Capítulo 11 ➡️](Volumen-12-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-12-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-12-Capitulo-11)
+
+</div>
 
 ---
 

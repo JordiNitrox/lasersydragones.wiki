@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 20](Volumen-17-Capitulo-20) | [📚 Volumen 17](Volumen-17) | [Glosario y Personajes ➡️](Volumen-17-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 20**](Volumen-17-Capitulo-20) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 17**](Volumen-17) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-17-Glosario)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Tintineo Intenso: Huida del Maelstrom a bordo del Hippocampus junto a Keiden Ash
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 20](Volumen-17-Capitulo-20) | [📚 Volumen 17](Volumen-17) | [Glosario y Personajes ➡️](Volumen-17-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 20**](Volumen-17-Capitulo-20) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 17**](Volumen-17) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-17-Glosario)
+
+</div>
 
 ---
 

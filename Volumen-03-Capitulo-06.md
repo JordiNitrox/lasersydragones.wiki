@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-03-Capitulo-05) | [📚 Volumen 3](Volumen-03) | [Capítulo 7 ➡️](Volumen-03-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-03-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-03-Capitulo-07)
+
+</div>
 
 ---
 
@@ -121,9 +123,11 @@ El monstruo abrió sus fauces en una mueca que imitaba una sonrisa humana, y se 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-03-Capitulo-05) | [📚 Volumen 3](Volumen-03) | [Capítulo 7 ➡️](Volumen-03-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-03-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-03-Capitulo-07)
+
+</div>
 
 ---
 

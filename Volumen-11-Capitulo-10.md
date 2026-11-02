@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-11-Capitulo-09) | [📚 Volumen 11](Volumen-11) | [Capítulo 11 ➡️](Volumen-11-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-11-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-11-Capitulo-11)
+
+</div>
 
 ---
 
@@ -94,9 +96,11 @@ Habían ganado. La deuda con Kairos estaba saldada y la libertad volvía a perte
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-11-Capitulo-09) | [📚 Volumen 11](Volumen-11) | [Capítulo 11 ➡️](Volumen-11-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-11-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-11-Capitulo-11)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-05-Capitulo-07) | [📚 Volumen 5](Volumen-05) | [Capítulo 9 ➡️](Volumen-05-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-05-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-05-Capitulo-09)
+
+</div>
 
 ---
 
@@ -108,9 +110,11 @@ El pelotón se acomodó en la cámara de la cumbre, asegurando los accesos para 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-05-Capitulo-07) | [📚 Volumen 5](Volumen-05) | [Capítulo 9 ➡️](Volumen-05-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-05-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-05-Capitulo-09)
+
+</div>
 
 ---
 

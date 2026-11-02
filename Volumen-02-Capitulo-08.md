@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-02-Capitulo-07) | [📚 Volumen 2](Volumen-02) | [Capítulo 9 ➡️](Volumen-02-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-02-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-02-Capitulo-09)
+
+</div>
 
 ---
 
@@ -128,9 +130,11 @@ Benrey amartilló su fusil con un chasquido seco y miró hacia la puerta de acce
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-02-Capitulo-07) | [📚 Volumen 2](Volumen-02) | [Capítulo 9 ➡️](Volumen-02-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-02-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-02-Capitulo-09)
+
+</div>
 
 ---
 

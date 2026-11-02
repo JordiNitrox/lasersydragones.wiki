@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-16-Capitulo-12) | [📚 Volumen 16](Volumen-16) | [Capítulo 14 ➡️](Volumen-16-Capitulo-14)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-16-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 14** ➡️](Volumen-16-Capitulo-14)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Kairos anuncia que canalizará su propia alma y energía vital en la Piedra para
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-16-Capitulo-12) | [📚 Volumen 16](Volumen-16) | [Capítulo 14 ➡️](Volumen-16-Capitulo-14)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-16-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 14** ➡️](Volumen-16-Capitulo-14)
+
+</div>
 
 ---
 

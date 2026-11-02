@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 8](Volumen-08) | [Prólogo ➡️](Volumen-08-Prologo)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Prólogo** ➡️](Volumen-08-Prologo)
+
+</div>
 
 ---
 
@@ -43,9 +45,11 @@ Esta obra es una adaptación literaria sin ánimo de lucro realizada por y para 
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 8](Volumen-08) | [Prólogo ➡️](Volumen-08-Prologo)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Prólogo** ➡️](Volumen-08-Prologo)
+
+</div>
 
 ---
 

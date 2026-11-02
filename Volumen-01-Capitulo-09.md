@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-01-Capitulo-08) | [📚 Volumen 1](Volumen-01) | [Capítulo 10 ➡️](Volumen-01-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-01-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-01-Capitulo-10)
+
+</div>
 
 ---
 
@@ -156,9 +158,11 @@ Marloc miró a sus compañeros y asintió:
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-01-Capitulo-08) | [📚 Volumen 1](Volumen-01) | [Capítulo 10 ➡️](Volumen-01-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-01-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-01-Capitulo-10)
+
+</div>
 
 ---
 

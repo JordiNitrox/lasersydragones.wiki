@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-20-Capitulo-08) | [📚 Volumen 20](Volumen-20) | [Capítulo 10 ➡️](Volumen-20-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-20-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 20**](Volumen-20) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-20-Capitulo-10)
+
+</div>
 
 ---
 
@@ -30,9 +32,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-20-Capitulo-08) | [📚 Volumen 20](Volumen-20) | [Capítulo 10 ➡️](Volumen-20-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-20-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 20**](Volumen-20) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-20-Capitulo-10)
+
+</div>
 
 ---
 

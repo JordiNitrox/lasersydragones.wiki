@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-13-Prologo) | [📚 Volumen 13](Volumen-13) | [Capítulo 2 ➡️](Volumen-13-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-13-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-13-Capitulo-02)
+
+</div>
 
 ---
 
@@ -123,9 +125,11 @@ Zivok levantó el cañón de su arma, Triel preparó su rifle sónico y A.Xel ex
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-13-Prologo) | [📚 Volumen 13](Volumen-13) | [Capítulo 2 ➡️](Volumen-13-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-13-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-13-Capitulo-02)
+
+</div>
 
 ---
 

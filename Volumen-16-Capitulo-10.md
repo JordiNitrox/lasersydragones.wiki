@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-16-Capitulo-09) | [📚 Volumen 16](Volumen-16) | [Capítulo 11 ➡️](Volumen-16-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-16-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-16-Capitulo-11)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ El asteroide se posiciona en las coordenadas exactas de la fractura del Maelstro
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-16-Capitulo-09) | [📚 Volumen 16](Volumen-16) | [Capítulo 11 ➡️](Volumen-16-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-16-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-16-Capitulo-11)
+
+</div>
 
 ---
 

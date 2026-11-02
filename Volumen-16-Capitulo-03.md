@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-16-Capitulo-02) | [📚 Volumen 16](Volumen-16) | [Capítulo 4 ➡️](Volumen-16-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-16-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-16-Capitulo-04)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Infiltración de espías drow en los muelles. Zivok y A.Xel lideran una emboscad
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-16-Capitulo-02) | [📚 Volumen 16](Volumen-16) | [Capítulo 4 ➡️](Volumen-16-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-16-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-16-Capitulo-04)
+
+</div>
 
 ---
 

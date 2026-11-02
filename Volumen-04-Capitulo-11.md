@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-04-Capitulo-10) | [📚 Volumen 4](Volumen-04) | [Capítulo 12 ➡️](Volumen-04-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-04-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-04-Capitulo-12)
+
+</div>
 
 ---
 
@@ -192,9 +194,11 @@ Triel cargó su soldador sónico en la pistolera y sonrió con fría determinaci
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-04-Capitulo-10) | [📚 Volumen 4](Volumen-04) | [Capítulo 12 ➡️](Volumen-04-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-04-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-04-Capitulo-12)
+
+</div>
 
 ---
 

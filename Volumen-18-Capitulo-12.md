@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-18-Capitulo-11) | [📚 Volumen 18](Volumen-18) | [Capítulo 13 ➡️](Volumen-18-Capitulo-13)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-18-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 13** ➡️](Volumen-18-Capitulo-13)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Triel y Kairos estabilizan el núcleo de A.Xel mientras Zivok persigue a Null-9 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-18-Capitulo-11) | [📚 Volumen 18](Volumen-18) | [Capítulo 13 ➡️](Volumen-18-Capitulo-13)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-18-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 13** ➡️](Volumen-18-Capitulo-13)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-15-Capitulo-05) | [📚 Volumen 15](Volumen-15) | [Capítulo 7 ➡️](Volumen-15-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-15-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-15-Capitulo-07)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Exploración de la Biblioteca de la Brecha. Descubrimiento de textos y holograma
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-15-Capitulo-05) | [📚 Volumen 15](Volumen-15) | [Capítulo 7 ➡️](Volumen-15-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-15-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-15-Capitulo-07)
+
+</div>
 
 ---
 

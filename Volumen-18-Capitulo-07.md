@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-18-Capitulo-06) | [📚 Volumen 18](Volumen-18) | [Capítulo 8 ➡️](Volumen-18-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-18-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-18-Capitulo-08)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Emboscada de francotiradores androides y gules eoxianos en la Gran Plaza de la C
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-18-Capitulo-06) | [📚 Volumen 18](Volumen-18) | [Capítulo 8 ➡️](Volumen-18-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-18-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-18-Capitulo-08)
+
+</div>
 
 ---
 

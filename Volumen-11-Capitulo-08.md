@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-11-Capitulo-07) | [📚 Volumen 11](Volumen-11) | [Capítulo 9 ➡️](Volumen-11-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-11-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-11-Capitulo-09)
+
+</div>
 
 ---
 
@@ -92,9 +94,11 @@ Al final del túnel, la penumbra dio paso al resplandor azulado de una colosal c
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-11-Capitulo-07) | [📚 Volumen 11](Volumen-11) | [Capítulo 9 ➡️](Volumen-11-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-11-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-11-Capitulo-09)
+
+</div>
 
 ---
 

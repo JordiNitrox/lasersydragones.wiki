@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-02-Capitulo-04) | [📚 Volumen 2](Volumen-02) | [Capítulo 6 ➡️](Volumen-02-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-02-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-02-Capitulo-06)
+
+</div>
 
 ---
 
@@ -178,9 +180,11 @@ Con el maletín de cámaras de Marcellus a buen recaudo en los anclajes de Gerty
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-02-Capitulo-04) | [📚 Volumen 2](Volumen-02) | [Capítulo 6 ➡️](Volumen-02-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-02-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-02-Capitulo-06)
+
+</div>
 
 ---
 

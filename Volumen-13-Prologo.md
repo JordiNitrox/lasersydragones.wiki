@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-13-Nota-Editorial) | [📚 Volumen 13](Volumen-13) | [Capítulo 1 ➡️](Volumen-13-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-13-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-13-Capitulo-01)
+
+</div>
 
 ---
 
@@ -36,9 +38,11 @@ El laberinto exigía su tributo. Y la tripulación debía descender al epicentro
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-13-Nota-Editorial) | [📚 Volumen 13](Volumen-13) | [Capítulo 1 ➡️](Volumen-13-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-13-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-13-Capitulo-01)
+
+</div>
 
 ---
 

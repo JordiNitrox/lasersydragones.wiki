@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-16-Capitulo-04) | [📚 Volumen 16](Volumen-16) | [Capítulo 6 ➡️](Volumen-16-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-16-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-16-Capitulo-06)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-16-Capitulo-04) | [📚 Volumen 16](Volumen-16) | [Capítulo 6 ➡️](Volumen-16-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-16-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-16-Capitulo-06)
+
+</div>
 
 ---
 

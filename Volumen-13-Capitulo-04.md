@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-13-Capitulo-03) | [📚 Volumen 13](Volumen-13) | [Capítulo 5 ➡️](Volumen-13-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-13-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-13-Capitulo-05)
+
+</div>
 
 ---
 
@@ -110,9 +112,11 @@ Yolmar apretó las placas metálicas contra su pecho hasta clavarse los bordes e
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-13-Capitulo-03) | [📚 Volumen 13](Volumen-13) | [Capítulo 5 ➡️](Volumen-13-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-13-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-13-Capitulo-05)
+
+</div>
 
 ---
 

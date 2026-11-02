@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-05-Capitulo-04) | [📚 Volumen 5](Volumen-05) | [Capítulo 6 ➡️](Volumen-05-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-05-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-05-Capitulo-06)
+
+</div>
 
 ---
 
@@ -102,9 +104,11 @@ Ante ellos, recortándose nítida contra el cielo matutino, se alzaba por fin la
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-05-Capitulo-04) | [📚 Volumen 5](Volumen-05) | [Capítulo 6 ➡️](Volumen-05-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-05-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-05-Capitulo-06)
+
+</div>
 
 ---
 

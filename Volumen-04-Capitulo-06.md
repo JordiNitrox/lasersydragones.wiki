@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-04-Capitulo-05) | [📚 Volumen 4](Volumen-04) | [Capítulo 7 ➡️](Volumen-04-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-04-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-04-Capitulo-07)
+
+</div>
 
 ---
 
@@ -265,9 +267,11 @@ El ser ladeó su masa encefálica hacia los intrusos, dejando que una voz resona
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-04-Capitulo-05) | [📚 Volumen 4](Volumen-04) | [Capítulo 7 ➡️](Volumen-04-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-04-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-04-Capitulo-07)
+
+</div>
 
 ---
 

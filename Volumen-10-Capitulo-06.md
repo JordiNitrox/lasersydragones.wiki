@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-10-Capitulo-05) | [📚 Volumen 10](Volumen-10) | [Capítulo 7 ➡️](Volumen-10-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-10-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-10-Capitulo-07)
+
+</div>
 
 ---
 
@@ -111,9 +113,11 @@ El ysoki se ajustó la visera protectora, tomó una linterna química entre los 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-10-Capitulo-05) | [📚 Volumen 10](Volumen-10) | [Capítulo 7 ➡️](Volumen-10-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-10-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-10-Capitulo-07)
+
+</div>
 
 ---
 

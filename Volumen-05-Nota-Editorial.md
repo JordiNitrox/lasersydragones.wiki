@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 5](Volumen-05) | [Prólogo ➡️](Volumen-05-Prologo)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Prólogo** ➡️](Volumen-05-Prologo)
+
+</div>
 
 ---
 
@@ -43,9 +45,11 @@ Siguiendo el riguroso protocolo de fidelidad canónica del proyecto, todos los s
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 5](Volumen-05) | [Prólogo ➡️](Volumen-05-Prologo)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Prólogo** ➡️](Volumen-05-Prologo)
+
+</div>
 
 ---
 

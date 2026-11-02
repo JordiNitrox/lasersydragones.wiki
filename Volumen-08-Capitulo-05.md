@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-08-Capitulo-04) | [📚 Volumen 8](Volumen-08) | [Capítulo 6 ➡️](Volumen-08-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-08-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-08-Capitulo-06)
+
+</div>
 
 ---
 
@@ -212,9 +214,11 @@ Greatel tecleó un código de seis dígitos en el panel táctil. Los pestillos h
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-08-Capitulo-04) | [📚 Volumen 8](Volumen-08) | [Capítulo 6 ➡️](Volumen-08-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-08-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-08-Capitulo-06)
+
+</div>
 
 ---
 

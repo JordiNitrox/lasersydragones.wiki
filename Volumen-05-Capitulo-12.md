@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-05-Capitulo-11) | [📚 Volumen 5](Volumen-05) | [Capítulo 13 ➡️](Volumen-05-Capitulo-13)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-05-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 13** ➡️](Volumen-05-Capitulo-13)
+
+</div>
 
 ---
 
@@ -106,9 +108,11 @@ El gran atrio del templo volvía a estar en silencio. El camino hacia el sanctas
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-05-Capitulo-11) | [📚 Volumen 5](Volumen-05) | [Capítulo 13 ➡️](Volumen-05-Capitulo-13)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-05-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 13** ➡️](Volumen-05-Capitulo-13)
+
+</div>
 
 ---
 

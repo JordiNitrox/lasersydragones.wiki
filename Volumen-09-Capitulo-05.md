@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-09-Capitulo-04) | [📚 Volumen 9](Volumen-09) | [Capítulo 6 ➡️](Volumen-09-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-09-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-09-Capitulo-06)
+
+</div>
 
 ---
 
@@ -118,9 +120,11 @@ Benrey Galway saltó por el hueco de la puerta derribada, se sacudió el polvo d
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-09-Capitulo-04) | [📚 Volumen 9](Volumen-09) | [Capítulo 6 ➡️](Volumen-09-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-09-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-09-Capitulo-06)
+
+</div>
 
 ---
 

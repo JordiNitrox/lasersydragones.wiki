@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-02-Capitulo-02) | [📚 Volumen 2](Volumen-02) | [Capítulo 4 ➡️](Volumen-02-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-02-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-02-Capitulo-04)
+
+</div>
 
 ---
 
@@ -248,9 +250,11 @@ Benrey sostuvo la misiva bajo la luz mortecina de los faroles callejeros, tragan
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-02-Capitulo-02) | [📚 Volumen 2](Volumen-02) | [Capítulo 4 ➡️](Volumen-02-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-02-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-02-Capitulo-04)
+
+</div>
 
 ---
 

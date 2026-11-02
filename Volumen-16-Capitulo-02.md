@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-16-Capitulo-01) | [📚 Volumen 16](Volumen-16) | [Capítulo 3 ➡️](Volumen-16-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-16-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-16-Capitulo-03)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Tensiones políticas en el casino: emisarios de la Casa Istrav exigen la entrega
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-16-Capitulo-01) | [📚 Volumen 16](Volumen-16) | [Capítulo 3 ➡️](Volumen-16-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-16-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-16-Capitulo-03)
+
+</div>
 
 ---
 

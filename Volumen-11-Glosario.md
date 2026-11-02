@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-11-Capitulo-13) | [📚 Volumen 11](Volumen-11) | [Vol 12 (Nota Editorial) ➡️](Volumen-12-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-11-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 12 (Nota Editorial)** ➡️](Volumen-12-Nota-Editorial)
+
+</div>
 
 ---
 
@@ -73,9 +75,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-11-Capitulo-13) | [📚 Volumen 11](Volumen-11) | [Vol 12 (Nota Editorial) ➡️](Volumen-12-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-11-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 12 (Nota Editorial)** ➡️](Volumen-12-Nota-Editorial)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-10-Nota-Editorial) | [📚 Volumen 10](Volumen-10) | [Capítulo 1 ➡️](Volumen-10-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-10-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-10-Capitulo-01)
+
+</div>
 
 ---
 
@@ -38,9 +40,11 @@ El viento cargado de ceniza y azufre aullaba entre los riscos fosilizados. La sa
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-10-Nota-Editorial) | [📚 Volumen 10](Volumen-10) | [Capítulo 1 ➡️](Volumen-10-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-10-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-10-Capitulo-01)
+
+</div>
 
 ---
 

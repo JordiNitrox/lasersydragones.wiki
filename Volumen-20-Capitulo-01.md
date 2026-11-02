@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-20-Nota-Editorial) | [📚 Volumen 20](Volumen-20) | [Capítulo 2 ➡️](Volumen-20-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-20-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 20**](Volumen-20) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-20-Capitulo-02)
+
+</div>
 
 ---
 
@@ -30,9 +32,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-20-Nota-Editorial) | [📚 Volumen 20](Volumen-20) | [Capítulo 2 ➡️](Volumen-20-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-20-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 20**](Volumen-20) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-20-Capitulo-02)
+
+</div>
 
 ---
 

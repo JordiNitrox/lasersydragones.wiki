@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 18](Volumen-17-Capitulo-18) | [📚 Volumen 17](Volumen-17) | [Capítulo 20 ➡️](Volumen-17-Capitulo-20)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 18**](Volumen-17-Capitulo-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 17**](Volumen-17) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 20** ➡️](Volumen-17-Capitulo-20)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 18](Volumen-17-Capitulo-18) | [📚 Volumen 17](Volumen-17) | [Capítulo 20 ➡️](Volumen-17-Capitulo-20)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 18**](Volumen-17-Capitulo-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 17**](Volumen-17) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 20** ➡️](Volumen-17-Capitulo-20)
+
+</div>
 
 ---
 

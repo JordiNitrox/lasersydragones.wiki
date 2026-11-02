@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-16-Nota-Editorial) | [📚 Volumen 16](Volumen-16) | [Capítulo 2 ➡️](Volumen-16-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-16-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-16-Capitulo-02)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Regreso al asteroide Kairos tras la expedición a Nejeor. La tripulación se ree
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-16-Nota-Editorial) | [📚 Volumen 16](Volumen-16) | [Capítulo 2 ➡️](Volumen-16-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-16-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-16-Capitulo-02)
+
+</div>
 
 ---
 

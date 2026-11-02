@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-07-Capitulo-13) | [📚 Volumen 7](Volumen-07) | [Vol 8 (Nota Editorial) ➡️](Volumen-08-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-07-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 8 (Nota Editorial)** ➡️](Volumen-08-Nota-Editorial)
+
+</div>
 
 ---
 
@@ -66,9 +68,11 @@ Los documentos y registros encriptados recuperados en la base del asteroide reve
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-07-Capitulo-13) | [📚 Volumen 7](Volumen-07) | [Vol 8 (Nota Editorial) ➡️](Volumen-08-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-07-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 8 (Nota Editorial)** ➡️](Volumen-08-Nota-Editorial)
+
+</div>
 
 ---
 

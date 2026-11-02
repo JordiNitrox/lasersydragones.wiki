@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-14-Capitulo-08) | [📚 Volumen 14](Volumen-14) | [Capítulo 10 ➡️](Volumen-14-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-14-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-14-Capitulo-10)
+
+</div>
 
 ---
 
@@ -98,9 +100,11 @@ Benrey contempló la Primera Llave Maestra que brillaba suavemente en su regazo:
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-14-Capitulo-08) | [📚 Volumen 14](Volumen-14) | [Capítulo 10 ➡️](Volumen-14-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-14-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-14-Capitulo-10)
+
+</div>
 
 ---
 

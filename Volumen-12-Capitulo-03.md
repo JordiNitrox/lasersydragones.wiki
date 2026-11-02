@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-12-Capitulo-02) | [📚 Volumen 12](Volumen-12) | [Capítulo 4 ➡️](Volumen-12-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-12-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-12-Capitulo-04)
+
+</div>
 
 ---
 
@@ -110,9 +112,11 @@ Zivok amartilló su rifle de arco con un chasquido metálico seco que resonó co
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-12-Capitulo-02) | [📚 Volumen 12](Volumen-12) | [Capítulo 4 ➡️](Volumen-12-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-12-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-12-Capitulo-04)
+
+</div>
 
 ---
 

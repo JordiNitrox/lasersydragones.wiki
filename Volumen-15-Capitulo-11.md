@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-15-Capitulo-10) | [📚 Volumen 15](Volumen-15) | [Capítulo 12 ➡️](Volumen-15-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-15-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-15-Capitulo-12)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Asalto final al helipuerto del comandante enemigo en Istamak. Duelo a muerte par
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-15-Capitulo-10) | [📚 Volumen 15](Volumen-15) | [Capítulo 12 ➡️](Volumen-15-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-15-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-15-Capitulo-12)
+
+</div>
 
 ---
 

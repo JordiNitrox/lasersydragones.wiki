@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-01-Prologo) | [📚 Volumen 1](Volumen-01) | [Capítulo 2 ➡️](Volumen-01-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-01-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-01-Capitulo-02)
+
+</div>
 
 ---
 
@@ -222,9 +224,11 @@ A.Xel ocupó la silla sin hacer ruido y tomó los cubiertos. Mientras el hambre 
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-01-Prologo) | [📚 Volumen 1](Volumen-01) | [Capítulo 2 ➡️](Volumen-01-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-01-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-01-Capitulo-02)
+
+</div>
 
 ---
 

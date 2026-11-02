@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-13-Capitulo-02) | [📚 Volumen 13](Volumen-13) | [Capítulo 4 ➡️](Volumen-13-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-13-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-13-Capitulo-04)
+
+</div>
 
 ---
 
@@ -90,9 +92,11 @@ En ambos frentes de la nave, la línea entre la vida y la muerte pendía de un s
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-13-Capitulo-02) | [📚 Volumen 13](Volumen-13) | [Capítulo 4 ➡️](Volumen-13-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-13-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-13-Capitulo-04)
+
+</div>
 
 ---
 

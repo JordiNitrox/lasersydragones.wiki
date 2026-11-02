@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-15-Capitulo-11) | [📚 Volumen 15](Volumen-15) | [Glosario y Personajes ➡️](Volumen-15-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-15-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-15-Glosario)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Victoria en Istamak. Los kishalos celebran su liberación y entregan al grupo la
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-15-Capitulo-11) | [📚 Volumen 15](Volumen-15) | [Glosario y Personajes ➡️](Volumen-15-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-15-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-15-Glosario)
+
+</div>
 
 ---
 

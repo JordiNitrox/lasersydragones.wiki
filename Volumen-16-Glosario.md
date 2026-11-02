@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 16](Volumen-16-Capitulo-16) | [📚 Volumen 16](Volumen-16) | [Vol 17 (Nota Editorial) ➡️](Volumen-17-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 16**](Volumen-16-Capitulo-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 17 (Nota Editorial)** ➡️](Volumen-17-Nota-Editorial)
+
+</div>
 
 ---
 
@@ -53,9 +55,11 @@ Al finalizar el arco de Nejeor, una visión espeluznante en el vacío cósmico m
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 16](Volumen-16-Capitulo-16) | [📚 Volumen 16](Volumen-16) | [Vol 17 (Nota Editorial) ➡️](Volumen-17-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 16**](Volumen-16-Capitulo-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 17 (Nota Editorial)** ➡️](Volumen-17-Nota-Editorial)
+
+</div>
 
 ---
 

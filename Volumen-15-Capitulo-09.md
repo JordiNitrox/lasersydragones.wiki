@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-15-Capitulo-08) | [📚 Volumen 15](Volumen-15) | [Capítulo 10 ➡️](Volumen-15-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-15-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-15-Capitulo-10)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Descenso a los archivos subterráneos más secretos de Istamak. La atmósfera se
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-15-Capitulo-08) | [📚 Volumen 15](Volumen-15) | [Capítulo 10 ➡️](Volumen-15-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-15-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-15-Capitulo-10)
+
+</div>
 
 ---
 

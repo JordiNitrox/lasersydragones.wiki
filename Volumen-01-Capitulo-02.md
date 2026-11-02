@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-01-Capitulo-01) | [📚 Volumen 1](Volumen-01) | [Capítulo 3 ➡️](Volumen-01-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-01-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-01-Capitulo-03)
+
+</div>
 
 ---
 
@@ -168,9 +170,11 @@ Chic sonrió ampliamente, mostrando los dientes amarillos.
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-01-Capitulo-01) | [📚 Volumen 1](Volumen-01) | [Capítulo 3 ➡️](Volumen-01-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-01-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-01-Capitulo-03)
+
+</div>
 
 ---
 

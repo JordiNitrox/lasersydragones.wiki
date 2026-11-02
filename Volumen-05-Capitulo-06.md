@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-05-Capitulo-05) | [📚 Volumen 5](Volumen-05) | [Capítulo 7 ➡️](Volumen-05-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-05-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-05-Capitulo-07)
+
+</div>
 
 ---
 
@@ -92,9 +94,11 @@ Desde lo alto de la cabeza de piedra, la risa enloquecida de Salas atronó en el
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-05-Capitulo-05) | [📚 Volumen 5](Volumen-05) | [Capítulo 7 ➡️](Volumen-05-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-05-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-05-Capitulo-07)
+
+</div>
 
 ---
 

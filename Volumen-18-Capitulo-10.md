@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-18-Capitulo-09) | [📚 Volumen 18](Volumen-18) | [Capítulo 11 ➡️](Volumen-18-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-18-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-18-Capitulo-11)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Combate contra constructos guardianes arcanos que protegen el umbral sagrado. Ka
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-18-Capitulo-09) | [📚 Volumen 18](Volumen-18) | [Capítulo 11 ➡️](Volumen-18-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-18-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-18-Capitulo-11)
+
+</div>
 
 ---
 

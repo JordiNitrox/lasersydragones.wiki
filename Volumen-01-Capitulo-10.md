@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-01-Capitulo-09) | [📚 Volumen 1](Volumen-01) | [Glosario y Personajes ➡️](Volumen-01-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-01-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-01-Glosario)
+
+</div>
 
 ---
 
@@ -440,9 +442,11 @@ El pasado que creían haber dejado sepultado en los bajos fondos acababa de alca
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-01-Capitulo-09) | [📚 Volumen 1](Volumen-01) | [Glosario y Personajes ➡️](Volumen-01-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-01-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-01-Glosario)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-06-Capitulo-05) | [📚 Volumen 6](Volumen-06) | [Capítulo 7 ➡️](Volumen-06-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-06-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-06-Capitulo-07)
+
+</div>
 
 ---
 
@@ -76,9 +78,11 @@ Un silencio sepulcral se adueñó del camarote, antes de que Triel estallara en 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-06-Capitulo-05) | [📚 Volumen 6](Volumen-06) | [Capítulo 7 ➡️](Volumen-06-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-06-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-06-Capitulo-07)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-16-Capitulo-03) | [📚 Volumen 16](Volumen-16) | [Capítulo 5 ➡️](Volumen-16-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-16-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-16-Capitulo-05)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Preparación de la Piedra Corazón: un artefacto místico pre-Brecha capaz de ra
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-16-Capitulo-03) | [📚 Volumen 16](Volumen-16) | [Capítulo 5 ➡️](Volumen-16-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-16-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-16-Capitulo-05)
+
+</div>
 
 ---
 

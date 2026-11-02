@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-03-Capitulo-10) | [📚 Volumen 3](Volumen-03) | [Glosario y Personajes ➡️](Volumen-03-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-03-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-03-Glosario)
+
+</div>
 
 ---
 
@@ -195,9 +197,11 @@ En sus ojos brilló un destello de inquietud y determinación. El respiro en Abs
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-03-Capitulo-10) | [📚 Volumen 3](Volumen-03) | [Glosario y Personajes ➡️](Volumen-03-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-03-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-03-Glosario)
+
+</div>
 
 ---
 

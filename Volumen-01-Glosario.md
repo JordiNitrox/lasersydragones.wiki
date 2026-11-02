@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-01-Capitulo-10) | [📚 Volumen 1](Volumen-01) | [Vol 2 (Prólogo) ➡️](Volumen-02-Prologo)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-01-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 2 (Prólogo)** ➡️](Volumen-02-Prologo)
+
+</div>
 
 ---
 
@@ -180,9 +182,11 @@ Pandilla callejera rival del Nivel 21 de la Espiga. Contratada por el Colectivo 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-01-Capitulo-10) | [📚 Volumen 1](Volumen-01) | [Vol 2 (Prólogo) ➡️](Volumen-02-Prologo)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-01-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 2 (Prólogo)** ➡️](Volumen-02-Prologo)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-09-Capitulo-05) | [📚 Volumen 9](Volumen-09) | [Capítulo 7 ➡️](Volumen-09-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-09-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-09-Capitulo-07)
+
+</div>
 
 ---
 
@@ -120,9 +122,11 @@ Habían cruzado las entrañas del frigorífico. Sobre sus cabezas, a escasos tra
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-09-Capitulo-05) | [📚 Volumen 9](Volumen-09) | [Capítulo 7 ➡️](Volumen-09-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-09-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-09-Capitulo-07)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-09-Capitulo-02) | [📚 Volumen 9](Volumen-09) | [Capítulo 4 ➡️](Volumen-09-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-09-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-09-Capitulo-04)
+
+</div>
 
 ---
 
@@ -114,9 +116,11 @@ Las nueve ruedas no estallables del vehículo patinaron sobre el asfalto antes d
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-09-Capitulo-02) | [📚 Volumen 9](Volumen-09) | [Capítulo 4 ➡️](Volumen-09-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-09-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-09-Capitulo-04)
+
+</div>
 
 ---
 

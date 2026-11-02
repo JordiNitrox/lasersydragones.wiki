@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-14-Capitulo-10) | [📚 Volumen 14](Volumen-14) | [Glosario y Personajes ➡️](Volumen-14-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-14-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-14-Glosario)
+
+</div>
 
 ---
 
@@ -154,9 +156,11 @@ Benrey desenfundó su pistola láser y señaló hacia las alturas brumosas de la
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-14-Capitulo-10) | [📚 Volumen 14](Volumen-14) | [Glosario y Personajes ➡️](Volumen-14-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-14-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-14-Glosario)
+
+</div>
 
 ---
 

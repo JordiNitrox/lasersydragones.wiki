@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-02-Capitulo-01) | [📚 Volumen 2](Volumen-02) | [Capítulo 3 ➡️](Volumen-02-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-02-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-02-Capitulo-03)
+
+</div>
 
 ---
 
@@ -130,9 +132,11 @@ Triel esbozó una sonrisa agradecida justo cuando Marloc y Benrey entraban al ta
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-02-Capitulo-01) | [📚 Volumen 2](Volumen-02) | [Capítulo 3 ➡️](Volumen-02-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-02-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-02-Capitulo-03)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-03-Capitulo-06) | [📚 Volumen 3](Volumen-03) | [Capítulo 8 ➡️](Volumen-03-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-03-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-03-Capitulo-08)
+
+</div>
 
 ---
 
@@ -134,9 +136,11 @@ Benrey se asomó a la cúpula superior, contemplando las estrellas que brillaban
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-03-Capitulo-06) | [📚 Volumen 3](Volumen-03) | [Capítulo 8 ➡️](Volumen-03-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-03-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-03-Capitulo-08)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-12-Capitulo-07) | [📚 Volumen 12](Volumen-12) | [Capítulo 9 ➡️](Volumen-12-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-12-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-12-Capitulo-09)
+
+</div>
 
 ---
 
@@ -88,9 +90,11 @@ Con un chasquido sincronizado de sus armas, los dos soldados no-muertos abrieron
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-12-Capitulo-07) | [📚 Volumen 12](Volumen-12) | [Capítulo 9 ➡️](Volumen-12-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-12-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-12-Capitulo-09)
+
+</div>
 
 ---
 

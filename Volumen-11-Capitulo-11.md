@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-11-Capitulo-10) | [📚 Volumen 11](Volumen-11) | [Capítulo 12 ➡️](Volumen-11-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-11-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-11-Capitulo-12)
+
+</div>
 
 ---
 
@@ -104,9 +106,11 @@ Anita alzó su talismán de hueso y sus ojos brillaron con un resplandor negruzc
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-11-Capitulo-10) | [📚 Volumen 11](Volumen-11) | [Capítulo 12 ➡️](Volumen-11-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-11-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-11-Capitulo-12)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 14](Volumen-13-Capitulo-14) | [📚 Volumen 13](Volumen-13) | [Glosario y Personajes ➡️](Volumen-13-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 14**](Volumen-13-Capitulo-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-13-Glosario)
+
+</div>
 
 ---
 
@@ -156,9 +158,11 @@ La *Estrella Errante* encendió sus propulsores y despegó hacia las profundidad
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 14](Volumen-13-Capitulo-14) | [📚 Volumen 13](Volumen-13) | [Glosario y Personajes ➡️](Volumen-13-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 14**](Volumen-13-Capitulo-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-13-Glosario)
+
+</div>
 
 ---
 

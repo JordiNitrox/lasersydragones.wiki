@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-16-Capitulo-07) | [📚 Volumen 16](Volumen-16) | [Capítulo 9 ➡️](Volumen-16-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-16-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-16-Capitulo-09)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Convocatoria general en el gran domo del casino. Kairos anuncia a los residentes
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-16-Capitulo-07) | [📚 Volumen 16](Volumen-16) | [Capítulo 9 ➡️](Volumen-16-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-16-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-16-Capitulo-09)
+
+</div>
 
 ---
 

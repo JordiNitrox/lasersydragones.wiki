@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-15-Capitulo-12) | [📚 Volumen 15](Volumen-15) | [Vol 16 (Nota Editorial) ➡️](Volumen-16-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-15-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 16 (Nota Editorial)** ➡️](Volumen-16-Nota-Editorial)
+
+</div>
 
 ---
 
@@ -55,9 +57,11 @@ Al conectarse a los bancos de datos de Istamak, A.Xel no solo descarga las coord
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-15-Capitulo-12) | [📚 Volumen 15](Volumen-15) | [Vol 16 (Nota Editorial) ➡️](Volumen-16-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-15-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 16 (Nota Editorial)** ➡️](Volumen-16-Nota-Editorial)
+
+</div>
 
 ---
 

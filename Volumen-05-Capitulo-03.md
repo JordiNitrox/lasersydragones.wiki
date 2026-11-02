@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-05-Capitulo-02) | [📚 Volumen 5](Volumen-05) | [Capítulo 4 ➡️](Volumen-05-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-05-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-05-Capitulo-04)
+
+</div>
 
 ---
 
@@ -100,9 +102,11 @@ A.Xel permanecía sentada en el borde del campamento, con los sensores calibrado
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-05-Capitulo-02) | [📚 Volumen 5](Volumen-05) | [Capítulo 4 ➡️](Volumen-05-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-05-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-05-Capitulo-04)
+
+</div>
 
 ---
 

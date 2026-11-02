@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 4](Volumen-04) | [Prólogo ➡️](Volumen-04-Prologo)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Prólogo** ➡️](Volumen-04-Prologo)
+
+</div>
 
 ---
 
@@ -43,9 +45,11 @@ El propósito de esta novelización es transformar la espontaneidad de la mesa d
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 4](Volumen-04) | [Prólogo ➡️](Volumen-04-Prologo)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Prólogo** ➡️](Volumen-04-Prologo)
+
+</div>
 
 ---
 

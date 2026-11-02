@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-04-Capitulo-02) | [📚 Volumen 4](Volumen-04) | [Capítulo 4 ➡️](Volumen-04-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-04-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-04-Capitulo-04)
+
+</div>
 
 ---
 
@@ -140,9 +142,11 @@ Il, Triel, A.Xel, Benrey y Gerty se amontonaron a trompicones en el asiento tras
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-04-Capitulo-02) | [📚 Volumen 4](Volumen-04) | [Capítulo 4 ➡️](Volumen-04-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-04-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-04-Capitulo-04)
+
+</div>
 
 ---
 

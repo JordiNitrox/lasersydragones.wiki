@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-12-Capitulo-06) | [📚 Volumen 12](Volumen-12) | [Capítulo 8 ➡️](Volumen-12-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-12-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-12-Capitulo-08)
+
+</div>
 
 ---
 
@@ -86,9 +88,11 @@ El cuerpo de Benrey fue arrastrado al abismo subterráneo del pecio, desaparecie
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-12-Capitulo-06) | [📚 Volumen 12](Volumen-12) | [Capítulo 8 ➡️](Volumen-12-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-12-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-12-Capitulo-08)
+
+</div>
 
 ---
 

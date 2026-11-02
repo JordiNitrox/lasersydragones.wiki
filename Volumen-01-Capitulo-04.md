@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-01-Capitulo-03) | [📚 Volumen 1](Volumen-01) | [Capítulo 5 ➡️](Volumen-01-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-01-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-01-Capitulo-05)
+
+</div>
 
 ---
 
@@ -84,9 +86,11 @@ Los cuatro forasteros habían quedado atrapados en el epicentro de la matanza.
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-01-Capitulo-03) | [📚 Volumen 1](Volumen-01) | [Capítulo 5 ➡️](Volumen-01-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-01-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-01-Capitulo-05)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-14-Capitulo-11) | [📚 Volumen 14](Volumen-14) | [Vol 15 (Nota Editorial) ➡️](Volumen-15-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-14-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 15 (Nota Editorial)** ➡️](Volumen-15-Nota-Editorial)
+
+</div>
 
 ---
 
@@ -72,9 +74,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-14-Capitulo-11) | [📚 Volumen 14](Volumen-14) | [Vol 15 (Nota Editorial) ➡️](Volumen-15-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-14-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 15 (Nota Editorial)** ➡️](Volumen-15-Nota-Editorial)
+
+</div>
 
 ---
 

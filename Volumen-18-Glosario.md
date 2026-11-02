@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-18-Capitulo-13) | [📚 Volumen 18](Volumen-18) | [Vol 19 (Nota Editorial) ➡️](Volumen-19-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-18-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 19 (Nota Editorial)** ➡️](Volumen-19-Nota-Editorial)
+
+</div>
 
 ---
 
@@ -55,9 +57,11 @@ A.Xel descubre que Miseria, los gemelos 9S y otros androides dispersos por los M
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-18-Capitulo-13) | [📚 Volumen 18](Volumen-18) | [Vol 19 (Nota Editorial) ➡️](Volumen-19-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-18-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 19 (Nota Editorial)** ➡️](Volumen-19-Nota-Editorial)
+
+</div>
 
 ---
 

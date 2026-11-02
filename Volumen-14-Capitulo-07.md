@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-14-Capitulo-06) | [📚 Volumen 14](Volumen-14) | [Capítulo 8 ➡️](Volumen-14-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-14-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-14-Capitulo-08)
+
+</div>
 
 ---
 
@@ -104,9 +106,11 @@ Zivok soltó una carcajada gutural, recargando el tambor de su cañón:
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-14-Capitulo-06) | [📚 Volumen 14](Volumen-14) | [Capítulo 8 ➡️](Volumen-14-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-14-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-14-Capitulo-08)
+
+</div>
 
 ---
 

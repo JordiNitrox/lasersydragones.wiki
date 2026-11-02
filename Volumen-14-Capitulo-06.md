@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-14-Capitulo-05) | [📚 Volumen 14](Volumen-14) | [Capítulo 7 ➡️](Volumen-14-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-14-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-14-Capitulo-07)
+
+</div>
 
 ---
 
@@ -118,9 +120,11 @@ A.Xel permaneció inmóvil en el centro del cuarto, sintiendo cómo el eco de aq
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-14-Capitulo-05) | [📚 Volumen 14](Volumen-14) | [Capítulo 7 ➡️](Volumen-14-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-14-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-14-Capitulo-07)
+
+</div>
 
 ---
 

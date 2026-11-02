@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-07-Capitulo-05) | [📚 Volumen 7](Volumen-07) | [Capítulo 7 ➡️](Volumen-07-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-07-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-07-Capitulo-07)
+
+</div>
 
 ---
 
@@ -125,9 +127,11 @@ La joven semi-drow no respondió. Bajó los brazos lentamente, dejando que su ca
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-07-Capitulo-05) | [📚 Volumen 7](Volumen-07) | [Capítulo 7 ➡️](Volumen-07-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-07-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-07-Capitulo-07)
+
+</div>
 
 ---
 

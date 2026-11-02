@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [🏠 Inicio Wiki](Home) | [👥 Personajes](Compendio-Dossier-Personajes) | [🪐 Escenarios](Compendio-Indice-Escenarios) | [🏢 Facciones](Compendio-Corporaciones-Facciones) | [📅 Cronología](Compendio-Cronologia-Volumenes)
-</p>
+<div align="center">
+
+[🏠 **Inicio Wiki**](Home) &nbsp;•&nbsp; [👥 **Personajes**](Compendio-Dossier-Personajes) &nbsp;•&nbsp; [🪐 **Escenarios**](Compendio-Indice-Escenarios) &nbsp;•&nbsp; [🏢 **Facciones**](Compendio-Corporaciones-Facciones) &nbsp;•&nbsp; [📅 **Cronología**](Compendio-Cronologia-Volumenes)
+
+</div>
 
 ---
 
@@ -75,9 +77,11 @@ Guerreros kish que ingresaron voluntariamente en las cámaras de biotransferenci
 
 ---
 
-<p align="center">
-  [🏠 Inicio Wiki](Home) | [👥 Personajes](Compendio-Dossier-Personajes) | [🪐 Escenarios](Compendio-Indice-Escenarios) | [🏢 Facciones](Compendio-Corporaciones-Facciones) | [📅 Cronología](Compendio-Cronologia-Volumenes)
-</p>
+<div align="center">
+
+[🏠 **Inicio Wiki**](Home) &nbsp;•&nbsp; [👥 **Personajes**](Compendio-Dossier-Personajes) &nbsp;•&nbsp; [🪐 **Escenarios**](Compendio-Indice-Escenarios) &nbsp;•&nbsp; [🏢 **Facciones**](Compendio-Corporaciones-Facciones) &nbsp;•&nbsp; [📅 **Cronología**](Compendio-Cronologia-Volumenes)
+
+</div>
 
 ---
 

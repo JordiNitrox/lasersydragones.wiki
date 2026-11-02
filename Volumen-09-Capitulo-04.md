@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-09-Capitulo-03) | [📚 Volumen 9](Volumen-09) | [Capítulo 5 ➡️](Volumen-09-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-09-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-09-Capitulo-05)
+
+</div>
 
 ---
 
@@ -106,9 +108,11 @@ A.Xel hundió el pie en el acelerador mientras el todoterreno se internaba en la
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-09-Capitulo-03) | [📚 Volumen 9](Volumen-09) | [Capítulo 5 ➡️](Volumen-09-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-09-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-09-Capitulo-05)
+
+</div>
 
 ---
 

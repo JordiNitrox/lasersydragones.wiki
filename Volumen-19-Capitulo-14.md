@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-19-Capitulo-13) | [📚 Volumen 19](Volumen-19) | [Glosario y Personajes ➡️](Volumen-19-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-19-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 19**](Volumen-19) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-19-Glosario)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-19-Capitulo-13) | [📚 Volumen 19](Volumen-19) | [Glosario y Personajes ➡️](Volumen-19-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-19-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 19**](Volumen-19) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-19-Glosario)
+
+</div>
 
 ---
 

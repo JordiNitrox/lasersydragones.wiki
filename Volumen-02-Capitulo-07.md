@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-02-Capitulo-06) | [📚 Volumen 2](Volumen-02) | [Capítulo 8 ➡️](Volumen-02-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-02-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-02-Capitulo-08)
+
+</div>
 
 ---
 
@@ -146,9 +148,11 @@ La puerta exterior se deslizó hacia arriba. Ante ellos se abrió el abismo negr
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-02-Capitulo-06) | [📚 Volumen 2](Volumen-02) | [Capítulo 8 ➡️](Volumen-02-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-02-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-02-Capitulo-08)
+
+</div>
 
 ---
 

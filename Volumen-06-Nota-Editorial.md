@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 6](Volumen-06) | [Prólogo ➡️](Volumen-06-Prologo)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Prólogo** ➡️](Volumen-06-Prologo)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Que el lector tome asiento en la cabina de la *Estrella Errante*. Los motores su
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 6](Volumen-06) | [Prólogo ➡️](Volumen-06-Prologo)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Prólogo** ➡️](Volumen-06-Prologo)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 14](Volumen-16-Capitulo-14) | [📚 Volumen 16](Volumen-16) | [Capítulo 16 ➡️](Volumen-16-Capitulo-16)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 14**](Volumen-16-Capitulo-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 16** ➡️](Volumen-16-Capitulo-16)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Triel corre hacia la consola del núcleo con su Custom Rig. Kairos se está desv
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 14](Volumen-16-Capitulo-14) | [📚 Volumen 16](Volumen-16) | [Capítulo 16 ➡️](Volumen-16-Capitulo-16)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 14**](Volumen-16-Capitulo-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 16** ➡️](Volumen-16-Capitulo-16)
+
+</div>
 
 ---
 

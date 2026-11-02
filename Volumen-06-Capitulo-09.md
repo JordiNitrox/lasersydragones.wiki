@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-06-Capitulo-08) | [📚 Volumen 6](Volumen-06) | [Capítulo 10 ➡️](Volumen-06-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-06-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-06-Capitulo-10)
+
+</div>
 
 ---
 
@@ -66,9 +68,11 @@ La noche caía sobre la Estación Ábsalon. Las luces de neón comenzaron a parp
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-06-Capitulo-08) | [📚 Volumen 6](Volumen-06) | [Capítulo 10 ➡️](Volumen-06-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-06-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-06-Capitulo-10)
+
+</div>
 
 ---
 

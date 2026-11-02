@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-15-Nota-Editorial) | [📚 Volumen 15](Volumen-15) | [Capítulo 2 ➡️](Volumen-15-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-15-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-15-Capitulo-02)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Entrada en el espacio aéreo de la gran ciudadela flotante de Istamak. Maravilla
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-15-Nota-Editorial) | [📚 Volumen 15](Volumen-15) | [Capítulo 2 ➡️](Volumen-15-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-15-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-15-Capitulo-02)
+
+</div>
 
 ---
 

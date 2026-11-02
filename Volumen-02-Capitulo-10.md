@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-02-Capitulo-09) | [📚 Volumen 2](Volumen-02) | [Capítulo 11 ➡️](Volumen-02-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-02-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-02-Capitulo-11)
+
+</div>
 
 ---
 
@@ -142,9 +144,11 @@ Benrey sacó las dos granadas de salmuera presurizada de su bandolera, con los o
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-02-Capitulo-09) | [📚 Volumen 2](Volumen-02) | [Capítulo 11 ➡️](Volumen-02-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-02-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-02-Capitulo-11)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-10-Capitulo-06) | [📚 Volumen 10](Volumen-10) | [Capítulo 8 ➡️](Volumen-10-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-10-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-10-Capitulo-08)
+
+</div>
 
 ---
 
@@ -110,9 +112,11 @@ Marloc sonrió, consultando la pantalla de su terminal portátil:
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-10-Capitulo-06) | [📚 Volumen 10](Volumen-10) | [Capítulo 8 ➡️](Volumen-10-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-10-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-10-Capitulo-08)
+
+</div>
 
 ---
 

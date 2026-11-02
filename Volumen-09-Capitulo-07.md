@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-09-Capitulo-06) | [📚 Volumen 9](Volumen-09) | [Capítulo 8 ➡️](Volumen-09-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-09-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-09-Capitulo-08)
+
+</div>
 
 ---
 
@@ -122,9 +124,11 @@ Los campeones de Zo! habían sobrevivido a la trampa. Ahora, el corazón de Eox 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-09-Capitulo-06) | [📚 Volumen 9](Volumen-09) | [Capítulo 8 ➡️](Volumen-09-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-09-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-09-Capitulo-08)
+
+</div>
 
 ---
 

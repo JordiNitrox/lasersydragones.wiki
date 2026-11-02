@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-13-Capitulo-11) | [📚 Volumen 13](Volumen-13) | [Capítulo 13 ➡️](Volumen-13-Capitulo-13)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-13-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 13** ➡️](Volumen-13-Capitulo-13)
+
+</div>
 
 ---
 
@@ -112,9 +114,11 @@ La pesadilla de la nave fantasma había terminado.
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-13-Capitulo-11) | [📚 Volumen 13](Volumen-13) | [Capítulo 13 ➡️](Volumen-13-Capitulo-13)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-13-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 13** ➡️](Volumen-13-Capitulo-13)
+
+</div>
 
 ---
 

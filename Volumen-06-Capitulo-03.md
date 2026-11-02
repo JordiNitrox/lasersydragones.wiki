@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-06-Capitulo-02) | [📚 Volumen 6](Volumen-06) | [Capítulo 4 ➡️](Volumen-06-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-06-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-06-Capitulo-04)
+
+</div>
 
 ---
 
@@ -74,9 +76,11 @@ Mientras comenzaban a caminar tras los piratas, Triel se acercó a Benrey y le s
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-06-Capitulo-02) | [📚 Volumen 6](Volumen-06) | [Capítulo 4 ➡️](Volumen-06-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-06-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-06-Capitulo-04)
+
+</div>
 
 ---
 

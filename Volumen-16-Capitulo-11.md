@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-16-Capitulo-10) | [📚 Volumen 16](Volumen-16) | [Capítulo 12 ➡️](Volumen-16-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-16-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-16-Capitulo-12)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Kairos desciende a la cámara del núcleo. La energía requerida para abrir el p
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-16-Capitulo-10) | [📚 Volumen 16](Volumen-16) | [Capítulo 12 ➡️](Volumen-16-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-16-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-16-Capitulo-12)
+
+</div>
 
 ---
 

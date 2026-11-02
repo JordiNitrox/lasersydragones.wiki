@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-06-Capitulo-13) | [📚 Volumen 6](Volumen-06) | [Vol 7 (Nota Editorial) ➡️](Volumen-07-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-06-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 7 (Nota Editorial)** ➡️](Volumen-07-Nota-Editorial)
+
+</div>
 
 ---
 
@@ -147,9 +149,11 @@ Despliega ocho cápsulas de asalto orbital pesado sobre Ukulam para recuperar la
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-06-Capitulo-13) | [📚 Volumen 6](Volumen-06) | [Vol 7 (Nota Editorial) ➡️](Volumen-07-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-06-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 7 (Nota Editorial)** ➡️](Volumen-07-Nota-Editorial)
+
+</div>
 
 ---
 

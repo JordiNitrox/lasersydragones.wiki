@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-03-Capitulo-01) | [📚 Volumen 3](Volumen-03) | [Capítulo 3 ➡️](Volumen-03-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-03-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-03-Capitulo-03)
+
+</div>
 
 ---
 
@@ -114,9 +116,11 @@ Y en el suelo, justo ante el umbral, el polvo flotante caía en línea recta, de
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-03-Capitulo-01) | [📚 Volumen 3](Volumen-03) | [Capítulo 3 ➡️](Volumen-03-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-03-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-03-Capitulo-03)
+
+</div>
 
 ---
 

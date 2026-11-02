@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-08-Capitulo-10) | [📚 Volumen 8](Volumen-08) | [Vol 9 (Nota Editorial) ➡️](Volumen-09-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-08-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 9 (Nota Editorial)** ➡️](Volumen-09-Nota-Editorial)
+
+</div>
 
 ---
 
@@ -56,9 +58,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-08-Capitulo-10) | [📚 Volumen 8](Volumen-08) | [Vol 9 (Nota Editorial) ➡️](Volumen-09-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-08-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 9 (Nota Editorial)** ➡️](Volumen-09-Nota-Editorial)
+
+</div>
 
 ---
 

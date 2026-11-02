@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-02-Capitulo-11) | [📚 Volumen 2](Volumen-02) | [Glosario y Personajes ➡️](Volumen-02-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-02-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-02-Glosario)
+
+</div>
 
 ---
 
@@ -226,9 +228,11 @@ Benrey ajustó los arneses de descenso y miró a sus compañeros con una sonrisa
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-02-Capitulo-11) | [📚 Volumen 2](Volumen-02) | [Glosario y Personajes ➡️](Volumen-02-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-02-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-02-Glosario)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-03-Capitulo-09) | [📚 Volumen 3](Volumen-03) | [Capítulo 11 ➡️](Volumen-03-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-03-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-03-Capitulo-11)
+
+</div>
 
 ---
 
@@ -166,9 +168,11 @@ La gran audiencia de arbitraje estaba a punto de comenzar.
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-03-Capitulo-09) | [📚 Volumen 3](Volumen-03) | [Capítulo 11 ➡️](Volumen-03-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-03-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-03-Capitulo-11)
+
+</div>
 
 ---
 

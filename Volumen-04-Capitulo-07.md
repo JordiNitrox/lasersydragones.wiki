@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-04-Capitulo-06) | [📚 Volumen 4](Volumen-04) | [Capítulo 8 ➡️](Volumen-04-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-04-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-04-Capitulo-08)
+
+</div>
 
 ---
 
@@ -142,9 +144,11 @@ Muhali contempló a los cuatro aventureros, midiendo la resolución en sus mirad
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-04-Capitulo-06) | [📚 Volumen 4](Volumen-04) | [Capítulo 8 ➡️](Volumen-04-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-04-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-04-Capitulo-08)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-07-Nota-Editorial) | [📚 Volumen 7](Volumen-07) | [Capítulo 1 ➡️](Volumen-07-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-07-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-07-Capitulo-01)
+
+</div>
 
 ---
 
@@ -36,9 +38,11 @@ Atrás quedaban las leyendas de Castrovel. Delante de ellos se abría el frío i
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-07-Nota-Editorial) | [📚 Volumen 7](Volumen-07) | [Capítulo 1 ➡️](Volumen-07-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-07-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-07-Capitulo-01)
+
+</div>
 
 ---
 

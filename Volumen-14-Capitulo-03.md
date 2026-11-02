@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-14-Capitulo-02) | [📚 Volumen 14](Volumen-14) | [Capítulo 4 ➡️](Volumen-14-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-14-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-14-Capitulo-04)
+
+</div>
 
 ---
 
@@ -118,9 +120,11 @@ Benrey miró hacia las torres ciclópeas de Istamak, recortadas contra el cielo 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-14-Capitulo-02) | [📚 Volumen 14](Volumen-14) | [Capítulo 4 ➡️](Volumen-14-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-14-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-14-Capitulo-04)
+
+</div>
 
 ---
 

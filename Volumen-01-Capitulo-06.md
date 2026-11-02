@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-01-Capitulo-05) | [📚 Volumen 1](Volumen-01) | [Capítulo 7 ➡️](Volumen-01-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-01-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-01-Capitulo-07)
+
+</div>
 
 ---
 
@@ -200,9 +202,11 @@ Benrey sonrió de oreja a oreja, acariciando la culata de su pistola:
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-01-Capitulo-05) | [📚 Volumen 1](Volumen-01) | [Capítulo 7 ➡️](Volumen-01-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-01-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-01-Capitulo-07)
+
+</div>
 
 ---
 

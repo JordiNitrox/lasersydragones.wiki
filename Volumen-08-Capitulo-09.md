@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-08-Capitulo-08) | [📚 Volumen 8](Volumen-08) | [Capítulo 10 ➡️](Volumen-08-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-08-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-08-Capitulo-10)
+
+</div>
 
 ---
 
@@ -214,9 +216,11 @@ Triel empuñó su pistola láser junto a Gerty, sintiendo la adrenalina arder en
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-08-Capitulo-08) | [📚 Volumen 8](Volumen-08) | [Capítulo 10 ➡️](Volumen-08-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-08-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-08-Capitulo-10)
+
+</div>
 
 ---
 

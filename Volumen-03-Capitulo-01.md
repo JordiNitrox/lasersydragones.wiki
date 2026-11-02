@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-03-Prologo) | [📚 Volumen 3](Volumen-03) | [Capítulo 2 ➡️](Volumen-03-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-03-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-03-Capitulo-02)
+
+</div>
 
 ---
 
@@ -168,9 +170,11 @@ Marloc la miró con serenidad y firmeza:
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-03-Prologo) | [📚 Volumen 3](Volumen-03) | [Capítulo 2 ➡️](Volumen-03-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-03-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-03-Capitulo-02)
+
+</div>
 
 ---
 

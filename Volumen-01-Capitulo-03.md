@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-01-Capitulo-02) | [📚 Volumen 1](Volumen-01) | [Capítulo 4 ➡️](Volumen-01-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-01-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-01-Capitulo-04)
+
+</div>
 
 ---
 
@@ -176,9 +178,11 @@ El aire que entró al vagón era helado, con un fuerte regusto a queroseno, acei
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-01-Capitulo-02) | [📚 Volumen 1](Volumen-01) | [Capítulo 4 ➡️](Volumen-01-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-01-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-01-Capitulo-04)
+
+</div>
 
 ---
 

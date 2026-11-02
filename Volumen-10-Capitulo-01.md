@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-10-Prologo) | [📚 Volumen 10](Volumen-10) | [Capítulo 2 ➡️](Volumen-10-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-10-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-10-Capitulo-02)
+
+</div>
 
 ---
 
@@ -145,9 +147,11 @@ Rawsh dio una palmada sonora en la coraza de Gerty, haciendo que el meca emitier
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-10-Prologo) | [📚 Volumen 10](Volumen-10) | [Capítulo 2 ➡️](Volumen-10-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-10-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-10-Capitulo-02)
+
+</div>
 
 ---
 

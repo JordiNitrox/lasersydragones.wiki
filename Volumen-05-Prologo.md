@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-05-Nota-Editorial) | [📚 Volumen 5](Volumen-05) | [Capítulo 1 ➡️](Volumen-05-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-05-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-05-Capitulo-01)
+
+</div>
 
 ---
 
@@ -52,9 +54,11 @@ Sin vacilar, los cuatro compañeros se adentraron en las sombras de la hierba al
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-05-Nota-Editorial) | [📚 Volumen 5](Volumen-05) | [Capítulo 1 ➡️](Volumen-05-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-05-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-05-Capitulo-01)
+
+</div>
 
 ---
 

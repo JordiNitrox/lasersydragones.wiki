@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-07-Capitulo-09) | [📚 Volumen 7](Volumen-07) | [Capítulo 11 ➡️](Volumen-07-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-07-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-07-Capitulo-11)
+
+</div>
 
 ---
 
@@ -201,9 +203,11 @@ En el silencio sepulcral de la habitación inmaculada, el eco del pasado acababa
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-07-Capitulo-09) | [📚 Volumen 7](Volumen-07) | [Capítulo 11 ➡️](Volumen-07-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-07-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-07-Capitulo-11)
+
+</div>
 
 ---
 

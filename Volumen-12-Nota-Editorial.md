@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 12](Volumen-12) | [Prólogo ➡️](Volumen-12-Prologo)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Prólogo** ➡️](Volumen-12-Prologo)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Esta obra es una adaptación literaria sin ánimo de lucro realizada por y para 
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 12](Volumen-12) | [Prólogo ➡️](Volumen-12-Prologo)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Prólogo** ➡️](Volumen-12-Prologo)
+
+</div>
 
 ---
 

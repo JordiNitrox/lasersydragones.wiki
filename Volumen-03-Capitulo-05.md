@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-03-Capitulo-04) | [📚 Volumen 3](Volumen-03) | [Capítulo 6 ➡️](Volumen-03-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-03-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-03-Capitulo-06)
+
+</div>
 
 ---
 
@@ -118,9 +120,11 @@ La pantalla del datapad parpadeó con una luz suave y azulada. Una interfaz holo
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-03-Capitulo-04) | [📚 Volumen 3](Volumen-03) | [Capítulo 6 ➡️](Volumen-03-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-03-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-03-Capitulo-06)
+
+</div>
 
 ---
 

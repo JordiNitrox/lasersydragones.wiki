@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-06-Nota-Editorial) | [📚 Volumen 6](Volumen-06) | [Capítulo 1 ➡️](Volumen-06-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-06-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-06-Capitulo-01)
+
+</div>
 
 ---
 
@@ -59,9 +61,11 @@ La expedición comenzaba el descenso. El Templo de los Doce Soles quedaba sepult
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-06-Nota-Editorial) | [📚 Volumen 6](Volumen-06) | [Capítulo 1 ➡️](Volumen-06-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-06-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-06-Capitulo-01)
+
+</div>
 
 ---
 

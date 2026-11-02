@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-10-Capitulo-07) | [📚 Volumen 10](Volumen-10) | [Capítulo 9 ➡️](Volumen-10-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-10-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-10-Capitulo-09)
+
+</div>
 
 ---
 
@@ -117,9 +119,11 @@ A través de las cámaras de seguridad que parpadeaban en la consola, vieron có
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-10-Capitulo-07) | [📚 Volumen 10](Volumen-10) | [Capítulo 9 ➡️](Volumen-10-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-10-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-10-Capitulo-09)
+
+</div>
 
 ---
 

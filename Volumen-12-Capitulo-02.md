@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-12-Capitulo-01) | [📚 Volumen 12](Volumen-12) | [Capítulo 3 ➡️](Volumen-12-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-12-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-12-Capitulo-03)
+
+</div>
 
 ---
 
@@ -98,9 +100,11 @@ La bestia abrió sus fauces en el silencio absoluto del vacío, pero la onda exp
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-12-Capitulo-01) | [📚 Volumen 12](Volumen-12) | [Capítulo 3 ➡️](Volumen-12-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-12-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-12-Capitulo-03)
+
+</div>
 
 ---
 

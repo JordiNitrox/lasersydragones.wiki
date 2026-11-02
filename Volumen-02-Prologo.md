@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 2](Volumen-02) | [Capítulo 1 ➡️](Volumen-02-Capitulo-01)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-02-Capitulo-01)
+
+</div>
 
 ---
 
@@ -34,9 +36,11 @@ La tormenta sobre Absalón no había terminado. Tan solo estaba tomando un breve
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 2](Volumen-02) | [Capítulo 1 ➡️](Volumen-02-Capitulo-01)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-02-Capitulo-01)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-11-Nota-Editorial) | [📚 Volumen 11](Volumen-11) | [Capítulo 1 ➡️](Volumen-11-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-11-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-11-Capitulo-01)
+
+</div>
 
 ---
 
@@ -40,9 +42,11 @@ La *Estrella Errante* encendió sus propulsores de maniobra, alineando su proa h
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-11-Nota-Editorial) | [📚 Volumen 11](Volumen-11) | [Capítulo 1 ➡️](Volumen-11-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-11-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-11-Capitulo-01)
+
+</div>
 
 ---
 

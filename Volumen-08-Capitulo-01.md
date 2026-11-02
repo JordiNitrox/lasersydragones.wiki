@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-08-Prologo) | [📚 Volumen 8](Volumen-08) | [Capítulo 2 ➡️](Volumen-08-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-08-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-08-Capitulo-02)
+
+</div>
 
 ---
 
@@ -196,9 +198,11 @@ La *Estrella Errante* rugió, despegó del hangar de Ceres X y, con un destello 
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-08-Prologo) | [📚 Volumen 8](Volumen-08) | [Capítulo 2 ➡️](Volumen-08-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-08-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-08-Capitulo-02)
+
+</div>
 
 ---
 

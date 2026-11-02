@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-15-Capitulo-07) | [📚 Volumen 15](Volumen-15) | [Capítulo 9 ➡️](Volumen-15-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-15-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-15-Capitulo-09)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Triel y A.Xel estabilizan a Zivok con sueros curativos mientras Benrey utiliza s
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-15-Capitulo-07) | [📚 Volumen 15](Volumen-15) | [Capítulo 9 ➡️](Volumen-15-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-15-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-15-Capitulo-09)
+
+</div>
 
 ---
 

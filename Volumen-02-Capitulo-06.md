@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-02-Capitulo-05) | [📚 Volumen 2](Volumen-02) | [Capítulo 7 ➡️](Volumen-02-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-02-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-02-Capitulo-07)
+
+</div>
 
 ---
 
@@ -156,9 +158,11 @@ Benrey saltó sobre su asiento, aferrando el comunicador táctico:
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-02-Capitulo-05) | [📚 Volumen 2](Volumen-02) | [Capítulo 7 ➡️](Volumen-02-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-02-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-02-Capitulo-07)
+
+</div>
 
 ---
 

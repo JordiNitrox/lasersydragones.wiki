@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-07-Capitulo-01) | [📚 Volumen 7](Volumen-07) | [Capítulo 3 ➡️](Volumen-07-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-07-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-07-Capitulo-03)
+
+</div>
 
 ---
 
@@ -209,9 +211,11 @@ A.Xel permaneció inmóvil en la oscuridad, con sus circuitos rosados brillando 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-07-Capitulo-01) | [📚 Volumen 7](Volumen-07) | [Capítulo 3 ➡️](Volumen-07-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-07-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-07-Capitulo-03)
+
+</div>
 
 ---
 

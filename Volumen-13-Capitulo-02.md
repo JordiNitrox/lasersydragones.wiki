@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-13-Capitulo-01) | [📚 Volumen 13](Volumen-13) | [Capítulo 3 ➡️](Volumen-13-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-13-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-13-Capitulo-03)
+
+</div>
 
 ---
 
@@ -120,9 +122,11 @@ La batalla por la supervivencia de los rezagados había comenzado en los dos ext
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-13-Capitulo-01) | [📚 Volumen 13](Volumen-13) | [Capítulo 3 ➡️](Volumen-13-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-13-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-13-Capitulo-03)
+
+</div>
 
 ---
 

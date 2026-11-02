@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-06-Capitulo-12) | [📚 Volumen 6](Volumen-06) | [Glosario y Personajes ➡️](Volumen-06-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-06-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-06-Glosario)
+
+</div>
 
 ---
 
@@ -114,9 +116,11 @@ El vacío aguardaba. Y en el corazón del cinturón de asteroides, los secretos 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-06-Capitulo-12) | [📚 Volumen 6](Volumen-06) | [Glosario y Personajes ➡️](Volumen-06-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-06-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-06-Glosario)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-19-Capitulo-08) | [📚 Volumen 19](Volumen-19) | [Capítulo 10 ➡️](Volumen-19-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-19-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 19**](Volumen-19) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-19-Capitulo-10)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Combate y avance a través de las cámaras interiores de la Ciudadela Perdida. L
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-19-Capitulo-08) | [📚 Volumen 19](Volumen-19) | [Capítulo 10 ➡️](Volumen-19-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-19-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 19**](Volumen-19) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-19-Capitulo-10)
+
+</div>
 
 ---
 

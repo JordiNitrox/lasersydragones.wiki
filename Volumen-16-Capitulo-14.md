@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-16-Capitulo-13) | [📚 Volumen 16](Volumen-16) | [Capítulo 15 ➡️](Volumen-16-Capitulo-15)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-16-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 15** ➡️](Volumen-16-Capitulo-15)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Apagón total en el asteroide Kairos. Gravedad cero repentina, atmósfera helán
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-16-Capitulo-13) | [📚 Volumen 16](Volumen-16) | [Capítulo 15 ➡️](Volumen-16-Capitulo-15)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-16-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 15** ➡️](Volumen-16-Capitulo-15)
+
+</div>
 
 ---
 

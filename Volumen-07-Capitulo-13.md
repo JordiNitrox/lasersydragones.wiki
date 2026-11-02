@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-07-Capitulo-12) | [📚 Volumen 7](Volumen-07) | [Glosario y Personajes ➡️](Volumen-07-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-07-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-07-Glosario)
+
+</div>
 
 ---
 
@@ -181,9 +183,11 @@ El sector residencial de Ceres los aguardaba con la calidez del hogar y el adió
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-07-Capitulo-12) | [📚 Volumen 7](Volumen-07) | [Glosario y Personajes ➡️](Volumen-07-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-07-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-07-Glosario)
+
+</div>
 
 ---
 

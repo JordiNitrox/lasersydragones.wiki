@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-11-Prologo) | [📚 Volumen 11](Volumen-11) | [Capítulo 2 ➡️](Volumen-11-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-11-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-11-Capitulo-02)
+
+</div>
 
 ---
 
@@ -130,9 +132,11 @@ Marloc desconectó su brazo cibernético con un suspiro cansado mientras las pan
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-11-Prologo) | [📚 Volumen 11](Volumen-11) | [Capítulo 2 ➡️](Volumen-11-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-11-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-11-Capitulo-02)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-05-Capitulo-10) | [📚 Volumen 5](Volumen-05) | [Capítulo 12 ➡️](Volumen-05-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-05-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-05-Capitulo-12)
+
+</div>
 
 ---
 
@@ -88,9 +90,11 @@ Frente a ellos, pesadas y enigmáticas, las grandes puertas de bronce y cristal 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-05-Capitulo-10) | [📚 Volumen 5](Volumen-05) | [Capítulo 12 ➡️](Volumen-05-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-05-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-05-Capitulo-12)
+
+</div>
 
 ---
 

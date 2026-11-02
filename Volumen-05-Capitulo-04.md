@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-05-Capitulo-03) | [📚 Volumen 5](Volumen-05) | [Capítulo 5 ➡️](Volumen-05-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-05-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-05-Capitulo-05)
+
+</div>
 
 ---
 
@@ -106,9 +108,11 @@ A.Xel bajó el arma lentamente, mientras una gota de refrigerante azul resbalaba
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-05-Capitulo-03) | [📚 Volumen 5](Volumen-05) | [Capítulo 5 ➡️](Volumen-05-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-05-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-05-Capitulo-05)
+
+</div>
 
 ---
 

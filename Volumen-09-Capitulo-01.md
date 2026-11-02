@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-09-Prologo) | [📚 Volumen 9](Volumen-09) | [Capítulo 2 ➡️](Volumen-09-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-09-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-09-Capitulo-02)
+
+</div>
 
 ---
 
@@ -136,9 +138,11 @@ Triel suspiró, cruzándose de brazos, mientras A.Xel cargaba un nuevo cargador 
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-09-Prologo) | [📚 Volumen 9](Volumen-09) | [Capítulo 2 ➡️](Volumen-09-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-09-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-09-Capitulo-02)
+
+</div>
 
 ---
 

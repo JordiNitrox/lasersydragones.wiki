@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-11-Capitulo-11) | [📚 Volumen 11](Volumen-11) | [Capítulo 13 ➡️](Volumen-11-Capitulo-13)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-11-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 13** ➡️](Volumen-11-Capitulo-13)
+
+</div>
 
 ---
 
@@ -92,9 +94,11 @@ La huida hacia los muelles estaba abierta, pero el precio del combate se refleja
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-11-Capitulo-11) | [📚 Volumen 11](Volumen-11) | [Capítulo 13 ➡️](Volumen-11-Capitulo-13)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-11-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 13** ➡️](Volumen-11-Capitulo-13)
+
+</div>
 
 ---
 

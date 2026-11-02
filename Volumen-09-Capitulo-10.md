@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-09-Capitulo-09) | [📚 Volumen 9](Volumen-09) | [Capítulo 11 ➡️](Volumen-09-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-09-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-09-Capitulo-11)
+
+</div>
 
 ---
 
@@ -112,9 +114,11 @@ Benrey Galway alzó su rifle sónico, enseñando los dientes con una sonrisa fer
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-09-Capitulo-09) | [📚 Volumen 9](Volumen-09) | [Capítulo 11 ➡️](Volumen-09-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-09-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-09-Capitulo-11)
+
+</div>
 
 ---
 

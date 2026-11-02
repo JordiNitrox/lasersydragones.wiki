@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 14](Volumen-19-Capitulo-14) | [📚 Volumen 19](Volumen-19) | [Vol 20 (Nota Editorial) ➡️](Volumen-20-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 14**](Volumen-19-Capitulo-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 19**](Volumen-19) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 20 (Nota Editorial)** ➡️](Volumen-20-Nota-Editorial)
+
+</div>
 
 ---
 
@@ -55,9 +57,11 @@ Con la Forja estabilizada y Null-9 derrotada, la tripulación activa la Treceava
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 14](Volumen-19-Capitulo-14) | [📚 Volumen 19](Volumen-19) | [Vol 20 (Nota Editorial) ➡️](Volumen-20-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 14**](Volumen-19-Capitulo-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 19**](Volumen-19) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 20 (Nota Editorial)** ➡️](Volumen-20-Nota-Editorial)
+
+</div>
 
 ---
 

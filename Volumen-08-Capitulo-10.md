@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-08-Capitulo-09) | [📚 Volumen 8](Volumen-08) | [Glosario y Personajes ➡️](Volumen-08-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-08-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-08-Glosario)
+
+</div>
 
 ---
 
@@ -286,9 +288,11 @@ La función de vodevil había terminado. La verdadera lucha por la supervivencia
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-08-Capitulo-09) | [📚 Volumen 8](Volumen-08) | [Glosario y Personajes ➡️](Volumen-08-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-08-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-08-Glosario)
+
+</div>
 
 ---
 

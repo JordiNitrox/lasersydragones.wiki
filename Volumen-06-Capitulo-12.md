@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-06-Capitulo-11) | [📚 Volumen 6](Volumen-06) | [Capítulo 13 ➡️](Volumen-06-Capitulo-13)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-06-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 13** ➡️](Volumen-06-Capitulo-13)
+
+</div>
 
 ---
 
@@ -88,9 +90,11 @@ Benrey Galway apretó los dientes, se ajustó las gafas de sol sobre el hocico y
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-06-Capitulo-11) | [📚 Volumen 6](Volumen-06) | [Capítulo 13 ➡️](Volumen-06-Capitulo-13)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-06-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 13** ➡️](Volumen-06-Capitulo-13)
+
+</div>
 
 ---
 

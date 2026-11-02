@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-12-Prologo) | [📚 Volumen 12](Volumen-12) | [Capítulo 2 ➡️](Volumen-12-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-12-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-12-Capitulo-02)
+
+</div>
 
 ---
 
@@ -102,9 +104,11 @@ Benrey alzó la cabeza. Aunque el miedo le atenazaba las entrañas, el brillo de
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-12-Prologo) | [📚 Volumen 12](Volumen-12) | [Capítulo 2 ➡️](Volumen-12-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-12-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-12-Capitulo-02)
+
+</div>
 
 ---
 

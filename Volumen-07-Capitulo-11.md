@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-07-Capitulo-10) | [📚 Volumen 7](Volumen-07) | [Capítulo 12 ➡️](Volumen-07-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-07-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-07-Capitulo-12)
+
+</div>
 
 ---
 
@@ -196,9 +198,11 @@ Los haces de plasma hendieron el vacío, sacudiendo los escudos de la *Estrella 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-07-Capitulo-10) | [📚 Volumen 7](Volumen-07) | [Capítulo 12 ➡️](Volumen-07-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-07-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-07-Capitulo-12)
+
+</div>
 
 ---
 

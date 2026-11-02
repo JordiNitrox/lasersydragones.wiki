@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-15-Capitulo-06) | [📚 Volumen 15](Volumen-15) | [Capítulo 8 ➡️](Volumen-15-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-15-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-15-Capitulo-08)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Ataque por sorpresa de un escuadrón de élite de la Flota de Cadáveres. Combat
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-15-Capitulo-06) | [📚 Volumen 15](Volumen-15) | [Capítulo 8 ➡️](Volumen-15-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-15-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-15-Capitulo-08)
+
+</div>
 
 ---
 

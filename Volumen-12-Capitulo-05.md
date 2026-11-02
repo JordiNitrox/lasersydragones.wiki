@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-12-Capitulo-04) | [📚 Volumen 12](Volumen-12) | [Capítulo 6 ➡️](Volumen-12-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-12-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-12-Capitulo-06)
+
+</div>
 
 ---
 
@@ -106,9 +108,11 @@ Con un zumbido electromagnético que erizó el vello de los tripulantes, el tran
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-12-Capitulo-04) | [📚 Volumen 12](Volumen-12) | [Capítulo 6 ➡️](Volumen-12-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-12-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-12-Capitulo-06)
+
+</div>
 
 ---
 

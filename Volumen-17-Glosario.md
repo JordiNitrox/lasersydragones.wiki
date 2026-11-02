@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 21](Volumen-17-Capitulo-21) | [📚 Volumen 17](Volumen-17) | [Vol 18 (Nota Editorial) ➡️](Volumen-18-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 21**](Volumen-17-Capitulo-21) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 17**](Volumen-17) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 18 (Nota Editorial)** ➡️](Volumen-18-Nota-Editorial)
+
+</div>
 
 ---
 
@@ -55,9 +57,11 @@ El cambio de conciencia altera la dinámica del grupo: donde antes había sarcas
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 21](Volumen-17-Capitulo-21) | [📚 Volumen 17](Volumen-17) | [Vol 18 (Nota Editorial) ➡️](Volumen-18-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 21**](Volumen-17-Capitulo-21) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 17**](Volumen-17) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 18 (Nota Editorial)** ➡️](Volumen-18-Nota-Editorial)
+
+</div>
 
 ---
 

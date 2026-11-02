@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-04-Capitulo-03) | [📚 Volumen 4](Volumen-04) | [Capítulo 5 ➡️](Volumen-04-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-04-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-04-Capitulo-05)
+
+</div>
 
 ---
 
@@ -136,9 +138,11 @@ Dispersos en los cojines aguardaban estibadores del Colectivo Hardscrabble, miem
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-04-Capitulo-03) | [📚 Volumen 4](Volumen-04) | [Capítulo 5 ➡️](Volumen-04-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-04-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-04-Capitulo-05)
+
+</div>
 
 ---
 

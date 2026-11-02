@@ -30,4 +30,8 @@ Puedes descargar la versión maquetada oficial con portada A4, tipografía edito
 👉 [**Descargar PDF en carpeta del proyecto**](https://github.com/JordiNitrox/lasersydragones/tree/main/soles_muertos/libros_pdf)
 
 ---
-<p align="center">[🏠 Volver a la Portada de la Biblioteca](Home)</p>
+<div align="center">
+
+[🏠 **Volver a la Portada de la Biblioteca**](Home)
+
+</div>

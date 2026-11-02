@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-09-Capitulo-12) | [📚 Volumen 9](Volumen-09) | [Vol 10 (Nota Editorial) ➡️](Volumen-10-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-09-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 10 (Nota Editorial)** ➡️](Volumen-10-Nota-Editorial)
+
+</div>
 
 ---
 
@@ -83,9 +85,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-09-Capitulo-12) | [📚 Volumen 9](Volumen-09) | [Vol 10 (Nota Editorial) ➡️](Volumen-10-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-09-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 10 (Nota Editorial)** ➡️](Volumen-10-Nota-Editorial)
+
+</div>
 
 ---
 

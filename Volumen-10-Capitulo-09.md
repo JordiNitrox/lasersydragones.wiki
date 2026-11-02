@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-10-Capitulo-08) | [📚 Volumen 10](Volumen-10) | [Capítulo 10 ➡️](Volumen-10-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-10-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-10-Capitulo-10)
+
+</div>
 
 ---
 
@@ -95,9 +97,11 @@ Apretó el gatillo.
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-10-Capitulo-08) | [📚 Volumen 10](Volumen-10) | [Capítulo 10 ➡️](Volumen-10-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-10-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-10-Capitulo-10)
+
+</div>
 
 ---
 

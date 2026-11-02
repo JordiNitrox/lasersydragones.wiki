@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-05-Capitulo-13) | [📚 Volumen 5](Volumen-05) | [Glosario y Personajes ➡️](Volumen-05-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-05-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-05-Glosario)
+
+</div>
 
 ---
 
@@ -106,9 +108,11 @@ Con el amanecer iluminando los doce soles de la cúpula sagrada, los héroes de 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-05-Capitulo-13) | [📚 Volumen 5](Volumen-05) | [Glosario y Personajes ➡️](Volumen-05-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-05-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-05-Glosario)
+
+</div>
 
 ---
 

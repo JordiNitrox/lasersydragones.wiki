@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-04-Capitulo-11) | [📚 Volumen 4](Volumen-04) | [Glosario y Personajes ➡️](Volumen-04-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-04-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-04-Glosario)
+
+</div>
 
 ---
 
@@ -212,9 +214,11 @@ Con paso firme y la mira de su fusil láser calibrada, A.Xel se internó en la s
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-04-Capitulo-11) | [📚 Volumen 4](Volumen-04) | [Glosario y Personajes ➡️](Volumen-04-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-04-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-04-Glosario)
+
+</div>
 
 ---
 

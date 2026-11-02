@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-02-Capitulo-12) | [📚 Volumen 2](Volumen-02) | [Vol 3 (Prólogo) ➡️](Volumen-03-Prologo)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-02-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 3 (Prólogo)** ➡️](Volumen-03-Prologo)
+
+</div>
 
 ---
 
@@ -188,9 +190,11 @@ Infección parasitaria transmitida por la mordedura de los Akatas a organismos v
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-02-Capitulo-12) | [📚 Volumen 2](Volumen-02) | [Vol 3 (Prólogo) ➡️](Volumen-03-Prologo)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-02-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 3 (Prólogo)** ➡️](Volumen-03-Prologo)
+
+</div>
 
 ---
 

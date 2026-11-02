@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-06-Capitulo-09) | [📚 Volumen 6](Volumen-06) | [Capítulo 11 ➡️](Volumen-06-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-06-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-06-Capitulo-11)
+
+</div>
 
 ---
 
@@ -84,9 +86,11 @@ Frente a ellos, al final de un pasillo enmoquetado, las puertas de madera de cao
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-06-Capitulo-09) | [📚 Volumen 6](Volumen-06) | [Capítulo 11 ➡️](Volumen-06-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-06-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-06-Capitulo-11)
+
+</div>
 
 ---
 

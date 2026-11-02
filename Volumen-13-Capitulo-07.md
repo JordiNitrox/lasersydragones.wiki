@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-13-Capitulo-06) | [📚 Volumen 13](Volumen-13) | [Capítulo 8 ➡️](Volumen-13-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-13-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-13-Capitulo-08)
+
+</div>
 
 ---
 
@@ -90,9 +92,11 @@ A su alrededor, el último Lovelorn yacía aplastado bajo el martillo de Gerty y
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-13-Capitulo-06) | [📚 Volumen 13](Volumen-13) | [Capítulo 8 ➡️](Volumen-13-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-13-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-13-Capitulo-08)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-03-Capitulo-08) | [📚 Volumen 3](Volumen-03) | [Capítulo 10 ➡️](Volumen-03-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-03-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-03-Capitulo-10)
+
+</div>
 
 ---
 
@@ -140,9 +142,11 @@ La fiesta rugía a su espalda con música y risas, pero las sombras de la galaxi
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-03-Capitulo-08) | [📚 Volumen 3](Volumen-03) | [Capítulo 10 ➡️](Volumen-03-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-03-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-03-Capitulo-10)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 3](Volumen-03) | [Capítulo 1 ➡️](Volumen-03-Capitulo-01)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-03-Capitulo-01)
+
+</div>
 
 ---
 
@@ -44,9 +46,11 @@ El abismo de la Roca del Drift los estaba esperando.
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 3](Volumen-03) | [Capítulo 1 ➡️](Volumen-03-Capitulo-01)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-03-Capitulo-01)
+
+</div>
 
 ---
 

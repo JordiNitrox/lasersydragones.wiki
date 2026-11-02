@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-02-Capitulo-08) | [📚 Volumen 2](Volumen-02) | [Capítulo 10 ➡️](Volumen-02-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-02-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-02-Capitulo-10)
+
+</div>
 
 ---
 
@@ -156,9 +158,11 @@ Al otro lado de la trinchera de latas de comida, dos pares de orejas gigantescas
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-02-Capitulo-08) | [📚 Volumen 2](Volumen-02) | [Capítulo 10 ➡️](Volumen-02-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-02-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-02-Capitulo-10)
+
+</div>
 
 ---
 

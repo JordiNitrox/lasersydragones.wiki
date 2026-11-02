@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-02-Capitulo-10) | [📚 Volumen 2](Volumen-02) | [Capítulo 12 ➡️](Volumen-02-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-02-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-02-Capitulo-12)
+
+</div>
 
 ---
 
@@ -175,9 +177,11 @@ Un pitido agudo de la consola principal rompió la atmósfera: cuatro archivos d
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-02-Capitulo-10) | [📚 Volumen 2](Volumen-02) | [Capítulo 12 ➡️](Volumen-02-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-02-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-02-Capitulo-12)
+
+</div>
 
 ---
 

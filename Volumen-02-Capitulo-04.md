@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-02-Capitulo-03) | [📚 Volumen 2](Volumen-02) | [Capítulo 5 ➡️](Volumen-02-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-02-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-02-Capitulo-05)
+
+</div>
 
 ---
 
@@ -144,9 +146,11 @@ Benrey apagó la pantalla holográfica con una sonrisa de oreja a oreja y miró 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-02-Capitulo-03) | [📚 Volumen 2](Volumen-02) | [Capítulo 5 ➡️](Volumen-02-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-02-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 2**](Volumen-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-02-Capitulo-05)
+
+</div>
 
 ---
 

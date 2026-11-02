@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-16-Capitulo-08) | [📚 Volumen 16](Volumen-16) | [Capítulo 10 ➡️](Volumen-16-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-16-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-16-Capitulo-10)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Ataque desesperado de una flotilla corsaria que intenta abordar el asteroide ant
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-16-Capitulo-08) | [📚 Volumen 16](Volumen-16) | [Capítulo 10 ➡️](Volumen-16-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-16-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-16-Capitulo-10)
+
+</div>
 
 ---
 

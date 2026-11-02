@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-11-Capitulo-05) | [📚 Volumen 11](Volumen-11) | [Capítulo 7 ➡️](Volumen-11-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-11-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-11-Capitulo-07)
+
+</div>
 
 ---
 
@@ -92,9 +94,11 @@ Triel acarició el metal frío del guardabarros con una sonrisa radiante que ilu
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-11-Capitulo-05) | [📚 Volumen 11](Volumen-11) | [Capítulo 7 ➡️](Volumen-11-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-11-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-11-Capitulo-07)
+
+</div>
 
 ---
 

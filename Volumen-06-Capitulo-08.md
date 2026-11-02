@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-06-Capitulo-07) | [📚 Volumen 6](Volumen-06) | [Capítulo 9 ➡️](Volumen-06-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-06-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-06-Capitulo-09)
+
+</div>
 
 ---
 
@@ -72,9 +74,11 @@ Triel asintió, visiblemente aliviada por la acogida de sus compañeros:
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-06-Capitulo-07) | [📚 Volumen 6](Volumen-06) | [Capítulo 9 ➡️](Volumen-06-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-06-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-06-Capitulo-09)
+
+</div>
 
 ---
 

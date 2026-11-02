@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-06-Capitulo-04) | [📚 Volumen 6](Volumen-06) | [Capítulo 6 ➡️](Volumen-06-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-06-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-06-Capitulo-06)
+
+</div>
 
 ---
 
@@ -76,9 +78,11 @@ Ukulam, con sus selvas impenetrables, sus templos olvidados y sus pesadillas de 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-06-Capitulo-04) | [📚 Volumen 6](Volumen-06) | [Capítulo 6 ➡️](Volumen-06-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-06-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-06-Capitulo-06)
+
+</div>
 
 ---
 

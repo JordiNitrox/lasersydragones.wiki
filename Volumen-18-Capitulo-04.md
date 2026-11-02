@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-18-Capitulo-03) | [📚 Volumen 18](Volumen-18) | [Capítulo 5 ➡️](Volumen-18-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-18-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-18-Capitulo-05)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Interrogatorio a los androides rebeldes. Benrey descubre que creen falsamente qu
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-18-Capitulo-03) | [📚 Volumen 18](Volumen-18) | [Capítulo 5 ➡️](Volumen-18-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-18-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-18-Capitulo-05)
+
+</div>
 
 ---
 

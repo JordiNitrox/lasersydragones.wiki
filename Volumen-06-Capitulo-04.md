@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-06-Capitulo-03) | [📚 Volumen 6](Volumen-06) | [Capítulo 5 ➡️](Volumen-06-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-06-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-06-Capitulo-05)
+
+</div>
 
 ---
 
@@ -86,9 +88,11 @@ Sin embargo, a lo lejos, el eco de turbinas atmosféricas y el aullido sordo de 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-06-Capitulo-03) | [📚 Volumen 6](Volumen-06) | [Capítulo 5 ➡️](Volumen-06-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-06-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-06-Capitulo-05)
+
+</div>
 
 ---
 

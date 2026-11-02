@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-17-Capitulo-10) | [📚 Volumen 17](Volumen-17) | [Capítulo 12 ➡️](Volumen-17-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-17-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 17**](Volumen-17) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-17-Capitulo-12)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Exploración y supervivencia táctica en el laberinto de pecios del Maelstrom. K
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-17-Capitulo-10) | [📚 Volumen 17](Volumen-17) | [Capítulo 12 ➡️](Volumen-17-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-17-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 17**](Volumen-17) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-17-Capitulo-12)
+
+</div>
 
 ---
 

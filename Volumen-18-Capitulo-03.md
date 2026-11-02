@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-18-Capitulo-02) | [📚 Volumen 18](Volumen-18) | [Capítulo 4 ➡️](Volumen-18-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-18-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-18-Capitulo-04)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Aparición de patrullas androides hostiles leales a Null-9. Tiroteo táctico en 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-18-Capitulo-02) | [📚 Volumen 18](Volumen-18) | [Capítulo 4 ➡️](Volumen-18-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-18-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-18-Capitulo-04)
+
+</div>
 
 ---
 

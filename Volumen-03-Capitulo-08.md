@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-03-Capitulo-07) | [📚 Volumen 3](Volumen-03) | [Capítulo 9 ➡️](Volumen-03-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-03-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-03-Capitulo-09)
+
+</div>
 
 ---
 
@@ -142,9 +144,11 @@ Habían ganado la batalla. Y la gloria los aguardaba.
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-03-Capitulo-07) | [📚 Volumen 3](Volumen-03) | [Capítulo 9 ➡️](Volumen-03-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-03-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-03-Capitulo-09)
+
+</div>
 
 ---
 

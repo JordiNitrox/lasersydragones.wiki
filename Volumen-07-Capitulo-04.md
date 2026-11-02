@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-07-Capitulo-03) | [📚 Volumen 7](Volumen-07) | [Capítulo 5 ➡️](Volumen-07-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-07-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-07-Capitulo-05)
+
+</div>
 
 ---
 
@@ -149,9 +151,11 @@ La emboscada en el templo del Devorador acababa de comenzar.
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-07-Capitulo-03) | [📚 Volumen 7](Volumen-07) | [Capítulo 5 ➡️](Volumen-07-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-07-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-07-Capitulo-05)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-08-Capitulo-03) | [📚 Volumen 8](Volumen-08) | [Capítulo 5 ➡️](Volumen-08-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-08-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-08-Capitulo-05)
+
+</div>
 
 ---
 
@@ -230,9 +232,11 @@ Triel contempló la espina del Marrowblight que Marloc guardaba en un cilindro d
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-08-Capitulo-03) | [📚 Volumen 8](Volumen-08) | [Capítulo 5 ➡️](Volumen-08-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-08-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-08-Capitulo-05)
+
+</div>
 
 ---
 

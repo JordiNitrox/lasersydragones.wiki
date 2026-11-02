@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 23](Volumen-20-Capitulo-23) | [📚 Volumen 20](Volumen-20) | *Fin del Volumen* ➡️
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 23**](Volumen-20-Capitulo-23) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 20**](Volumen-20) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [🏠 **Biblioteca (Home)**](Home)
+
+</div>
 
 ---
 
@@ -43,9 +45,11 @@ La Flota de los Cuerpos de Eox despliega su buque insignia para reclamar el Deva
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 23](Volumen-20-Capitulo-23) | [📚 Volumen 20](Volumen-20) | *Fin del Volumen* ➡️
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 23**](Volumen-20-Capitulo-23) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 20**](Volumen-20) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [🏠 **Biblioteca (Home)**](Home)
+
+</div>
 
 ---
 

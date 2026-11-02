@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-05-Prologo) | [📚 Volumen 5](Volumen-05) | [Capítulo 2 ➡️](Volumen-05-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-05-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-05-Capitulo-02)
+
+</div>
 
 ---
 
@@ -104,9 +106,11 @@ En la orilla norte, los cuatro aventureros y Gerty se desplomaron sobre el barro
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-05-Prologo) | [📚 Volumen 5](Volumen-05) | [Capítulo 2 ➡️](Volumen-05-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-05-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-05-Capitulo-02)
+
+</div>
 
 ---
 

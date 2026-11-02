@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-11-Capitulo-04) | [📚 Volumen 11](Volumen-11) | [Capítulo 6 ➡️](Volumen-11-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-11-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-11-Capitulo-06)
+
+</div>
 
 ---
 
@@ -104,9 +106,11 @@ Triel apretó los puños hasta que los nudillos se le pusieron blancos. Miró ha
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-11-Capitulo-04) | [📚 Volumen 11](Volumen-11) | [Capítulo 6 ➡️](Volumen-11-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-11-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-11-Capitulo-06)
+
+</div>
 
 ---
 

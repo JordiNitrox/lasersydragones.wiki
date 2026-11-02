@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-13-Capitulo-12) | [📚 Volumen 13](Volumen-13) | [Capítulo 14 ➡️](Volumen-13-Capitulo-14)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-13-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 14** ➡️](Volumen-13-Capitulo-14)
+
+</div>
 
 ---
 
@@ -136,9 +138,11 @@ Benrey, incluso en medio del delirio febril, entreabrió un ojo nublado y lanzó
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-13-Capitulo-12) | [📚 Volumen 13](Volumen-13) | [Capítulo 14 ➡️](Volumen-13-Capitulo-14)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-13-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 14** ➡️](Volumen-13-Capitulo-14)
+
+</div>
 
 ---
 

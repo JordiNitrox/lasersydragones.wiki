@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-06-Prologo) | [📚 Volumen 6](Volumen-06) | [Capítulo 2 ➡️](Volumen-06-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-06-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-06-Capitulo-02)
+
+</div>
 
 ---
 
@@ -86,9 +88,11 @@ Nadie sospechaba que, en las profundidades de aquellas aguas agitadas, algo ance
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-06-Prologo) | [📚 Volumen 6](Volumen-06) | [Capítulo 2 ➡️](Volumen-06-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-06-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-06-Capitulo-02)
+
+</div>
 
 ---
 

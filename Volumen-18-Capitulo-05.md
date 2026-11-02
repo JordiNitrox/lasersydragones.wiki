@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-18-Capitulo-04) | [📚 Volumen 18](Volumen-18) | [Capítulo 6 ➡️](Volumen-18-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-18-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-18-Capitulo-06)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Reencuentro con Miseria en un santuario oculto de la Ciudadela. Miseria advierte
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-18-Capitulo-04) | [📚 Volumen 18](Volumen-18) | [Capítulo 6 ➡️](Volumen-18-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-18-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-18-Capitulo-06)
+
+</div>
 
 ---
 

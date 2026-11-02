@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-03-Capitulo-03) | [📚 Volumen 3](Volumen-03) | [Capítulo 5 ➡️](Volumen-03-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-03-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-03-Capitulo-05)
+
+</div>
 
 ---
 
@@ -132,9 +134,11 @@ Triel, A.Xel y Marloc se acercaron con paso apresurado.
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-03-Capitulo-03) | [📚 Volumen 3](Volumen-03) | [Capítulo 5 ➡️](Volumen-03-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-03-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-03-Capitulo-05)
+
+</div>
 
 ---
 

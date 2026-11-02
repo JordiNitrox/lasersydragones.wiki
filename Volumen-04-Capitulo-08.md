@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-04-Capitulo-07) | [📚 Volumen 4](Volumen-04) | [Capítulo 9 ➡️](Volumen-04-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-04-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-04-Capitulo-09)
+
+</div>
 
 ---
 
@@ -134,9 +136,11 @@ El tiroteo acababa de comenzar.
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-04-Capitulo-07) | [📚 Volumen 4](Volumen-04) | [Capítulo 9 ➡️](Volumen-04-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-04-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-04-Capitulo-09)
+
+</div>
 
 ---
 

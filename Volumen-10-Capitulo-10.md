@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-10-Capitulo-09) | [📚 Volumen 10](Volumen-10) | [Capítulo 11 ➡️](Volumen-10-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-10-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-10-Capitulo-11)
+
+</div>
 
 ---
 
@@ -97,9 +99,11 @@ Corrieron a través de las pasarelas metálicas suspendidas sobre el abismo de c
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-10-Capitulo-09) | [📚 Volumen 10](Volumen-10) | [Capítulo 11 ➡️](Volumen-10-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-10-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-10-Capitulo-11)
+
+</div>
 
 ---
 

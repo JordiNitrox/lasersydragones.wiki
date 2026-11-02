@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-04-Prologo) | [📚 Volumen 4](Volumen-04) | [Capítulo 2 ➡️](Volumen-04-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-04-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-04-Capitulo-02)
+
+</div>
 
 ---
 
@@ -178,9 +180,11 @@ Marloc contempló a sus tres camaradas, sintiendo por primera vez en muchas hora
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-04-Prologo) | [📚 Volumen 4](Volumen-04) | [Capítulo 2 ➡️](Volumen-04-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-04-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-04-Capitulo-02)
+
+</div>
 
 ---
 

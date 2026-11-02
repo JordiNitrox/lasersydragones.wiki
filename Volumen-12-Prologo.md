@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-12-Nota-Editorial) | [📚 Volumen 12](Volumen-12) | [Capítulo 1 ➡️](Volumen-12-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-12-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-12-Capitulo-01)
+
+</div>
 
 ---
 
@@ -38,9 +40,11 @@ Benrey tragó saliva, afianzándose los bigotes mientras la corbeta encendía su
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-12-Nota-Editorial) | [📚 Volumen 12](Volumen-12) | [Capítulo 1 ➡️](Volumen-12-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-12-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-12-Capitulo-01)
+
+</div>
 
 ---
 

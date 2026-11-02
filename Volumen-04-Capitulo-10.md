@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-04-Capitulo-09) | [📚 Volumen 4](Volumen-04) | [Capítulo 11 ➡️](Volumen-04-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-04-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-04-Capitulo-11)
+
+</div>
 
 ---
 
@@ -144,9 +146,11 @@ Marloc sonrió con calidez, levantando su vaso de infusión:
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-04-Capitulo-09) | [📚 Volumen 4](Volumen-04) | [Capítulo 11 ➡️](Volumen-04-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-04-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-04-Capitulo-11)
+
+</div>
 
 ---
 

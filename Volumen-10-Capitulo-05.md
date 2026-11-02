@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-10-Capitulo-04) | [📚 Volumen 10](Volumen-10) | [Capítulo 6 ➡️](Volumen-10-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-10-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-10-Capitulo-06)
+
+</div>
 
 ---
 
@@ -107,9 +109,11 @@ Benrey agarró una fregona y comenzó a restregar el suelo con un frenesí deses
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-10-Capitulo-04) | [📚 Volumen 10](Volumen-10) | [Capítulo 6 ➡️](Volumen-10-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-10-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-10-Capitulo-06)
+
+</div>
 
 ---
 

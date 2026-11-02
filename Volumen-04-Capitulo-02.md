@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-04-Capitulo-01) | [📚 Volumen 4](Volumen-04) | [Capítulo 3 ➡️](Volumen-04-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-04-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-04-Capitulo-03)
+
+</div>
 
 ---
 
@@ -204,9 +206,11 @@ En ese instante, una ensordecedora detonación sacudió los accesos posteriores 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-04-Capitulo-01) | [📚 Volumen 4](Volumen-04) | [Capítulo 3 ➡️](Volumen-04-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-04-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-04-Capitulo-03)
+
+</div>
 
 ---
 

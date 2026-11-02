@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 15](Volumen-16-Capitulo-15) | [📚 Volumen 16](Volumen-16) | [Glosario y Personajes ➡️](Volumen-16-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 15**](Volumen-16-Capitulo-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-16-Glosario)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 15](Volumen-16-Capitulo-15) | [📚 Volumen 16](Volumen-16) | [Glosario y Personajes ➡️](Volumen-16-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 15**](Volumen-16-Capitulo-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 16**](Volumen-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-16-Glosario)
+
+</div>
 
 ---
 

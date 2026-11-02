@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-05-Capitulo-12) | [📚 Volumen 5](Volumen-05) | [Capítulo 14 ➡️](Volumen-05-Capitulo-14)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-05-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 14** ➡️](Volumen-05-Capitulo-14)
+
+</div>
 
 ---
 
@@ -106,9 +108,11 @@ Los cuatro aventureros, seguidos de cerca por Gerty, cruzaron el umbral hacia la
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-05-Capitulo-12) | [📚 Volumen 5](Volumen-05) | [Capítulo 14 ➡️](Volumen-05-Capitulo-14)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-05-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 14** ➡️](Volumen-05-Capitulo-14)
+
+</div>
 
 ---
 

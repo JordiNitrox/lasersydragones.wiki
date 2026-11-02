@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-04-Capitulo-12) | [📚 Volumen 4](Volumen-04) | [Vol 5 (Nota Editorial) ➡️](Volumen-05-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-04-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 5 (Nota Editorial)** ➡️](Volumen-05-Nota-Editorial)
+
+</div>
 
 ---
 
@@ -164,9 +166,11 @@ Antigua civilización élfica pre-Brecha que colonizó clandestinamente el conti
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 12](Volumen-04-Capitulo-12) | [📚 Volumen 4](Volumen-04) | [Vol 5 (Nota Editorial) ➡️](Volumen-05-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 12**](Volumen-04-Capitulo-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 5 (Nota Editorial)** ➡️](Volumen-05-Nota-Editorial)
+
+</div>
 
 ---
 

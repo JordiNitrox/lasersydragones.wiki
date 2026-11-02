@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-12-Capitulo-10) | [📚 Volumen 12](Volumen-12) | [Capítulo 12 ➡️](Volumen-12-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-12-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-12-Capitulo-12)
+
+</div>
 
 ---
 
@@ -124,9 +126,11 @@ Y en ese instante de quiebre psicológico absoluto, desde las sombras del techo 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-12-Capitulo-10) | [📚 Volumen 12](Volumen-12) | [Capítulo 12 ➡️](Volumen-12-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-12-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-12-Capitulo-12)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-12-Capitulo-05) | [📚 Volumen 12](Volumen-12) | [Capítulo 7 ➡️](Volumen-12-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-12-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-12-Capitulo-07)
+
+</div>
 
 ---
 
@@ -98,9 +100,11 @@ Habían llegado al complejo de Observación y Entretenimiento. El parque de las 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-12-Capitulo-05) | [📚 Volumen 12](Volumen-12) | [Capítulo 7 ➡️](Volumen-12-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-12-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-12-Capitulo-07)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-04-Nota-Editorial) | [📚 Volumen 4](Volumen-04) | [Capítulo 1 ➡️](Volumen-04-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-04-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-04-Capitulo-01)
+
+</div>
 
 ---
 
@@ -74,9 +76,11 @@ El grupo abandonó el Muelle 94, adentrándose en las avenidas silenciosas de Ab
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-04-Nota-Editorial) | [📚 Volumen 4](Volumen-04) | [Capítulo 1 ➡️](Volumen-04-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-04-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-04-Capitulo-01)
+
+</div>
 
 ---
 

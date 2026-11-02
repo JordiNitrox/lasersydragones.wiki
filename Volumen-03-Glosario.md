@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-03-Capitulo-11) | [📚 Volumen 3](Volumen-03) | [Vol 4 (Nota Editorial) ➡️](Volumen-04-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-03-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 4 (Nota Editorial)** ➡️](Volumen-04-Nota-Editorial)
+
+</div>
 
 ---
 
@@ -150,9 +152,11 @@ Leal pariente de Benrey en la Estación Absalón. Ferviente seguidor de sus anda
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-03-Capitulo-11) | [📚 Volumen 3](Volumen-03) | [Vol 4 (Nota Editorial) ➡️](Volumen-04-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-03-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 3**](Volumen-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 4 (Nota Editorial)** ➡️](Volumen-04-Nota-Editorial)
+
+</div>
 
 ---
 

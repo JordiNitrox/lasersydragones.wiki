@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 22](Volumen-20-Capitulo-22) | [📚 Volumen 20](Volumen-20) | [Glosario y Personajes ➡️](Volumen-20-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 22**](Volumen-20-Capitulo-22) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 20**](Volumen-20) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-20-Glosario)
+
+</div>
 
 ---
 
@@ -30,9 +32,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 22](Volumen-20-Capitulo-22) | [📚 Volumen 20](Volumen-20) | [Glosario y Personajes ➡️](Volumen-20-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 22**](Volumen-20-Capitulo-22) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 20**](Volumen-20) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-20-Glosario)
+
+</div>
 
 ---
 

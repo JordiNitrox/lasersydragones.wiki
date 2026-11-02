@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-07-Capitulo-07) | [📚 Volumen 7](Volumen-07) | [Capítulo 9 ➡️](Volumen-07-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-07-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-07-Capitulo-09)
+
+</div>
 
 ---
 
@@ -136,9 +138,11 @@ A.Xel descendió de la litera superior de un salto silencioso, envainando su cuc
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-07-Capitulo-07) | [📚 Volumen 7](Volumen-07) | [Capítulo 9 ➡️](Volumen-07-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-07-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-07-Capitulo-09)
+
+</div>
 
 ---
 

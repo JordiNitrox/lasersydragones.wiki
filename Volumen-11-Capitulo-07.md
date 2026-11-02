@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-11-Capitulo-06) | [📚 Volumen 11](Volumen-11) | [Capítulo 8 ➡️](Volumen-11-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-11-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-11-Capitulo-08)
+
+</div>
 
 ---
 
@@ -114,9 +116,11 @@ El rugido de los motores encendiéndose en los boxes inferiores sacudió los cim
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-11-Capitulo-06) | [📚 Volumen 11](Volumen-11) | [Capítulo 8 ➡️](Volumen-11-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-11-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-11-Capitulo-08)
+
+</div>
 
 ---
 

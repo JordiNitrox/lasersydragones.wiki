@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-18-Capitulo-08) | [📚 Volumen 18](Volumen-18) | [Capítulo 10 ➡️](Volumen-18-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-18-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-18-Capitulo-10)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Descenso a los niveles prohibidos bajo la Ciudadela. La arquitectura cambia: ale
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-18-Capitulo-08) | [📚 Volumen 18](Volumen-18) | [Capítulo 10 ➡️](Volumen-18-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-18-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-18-Capitulo-10)
+
+</div>
 
 ---
 

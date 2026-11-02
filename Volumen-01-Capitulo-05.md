@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-01-Capitulo-04) | [📚 Volumen 1](Volumen-01) | [Capítulo 6 ➡️](Volumen-01-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-01-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-01-Capitulo-06)
+
+</div>
 
 ---
 
@@ -96,9 +98,11 @@ Uno tras otro —el ysoki a la cabeza, seguido por Triel, la imponente mole de G
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-01-Capitulo-04) | [📚 Volumen 1](Volumen-01) | [Capítulo 6 ➡️](Volumen-01-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-01-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-01-Capitulo-06)
+
+</div>
 
 ---
 

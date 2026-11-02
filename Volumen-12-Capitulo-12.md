@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-12-Capitulo-11) | [📚 Volumen 12](Volumen-12) | [Glosario y Personajes ➡️](Volumen-12-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-12-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-12-Glosario)
+
+</div>
 
 ---
 
@@ -80,9 +82,11 @@ El choque final por el alma de *La Galway* y el destino de la tripulación acaba
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-12-Capitulo-11) | [📚 Volumen 12](Volumen-12) | [Glosario y Personajes ➡️](Volumen-12-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-12-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 12**](Volumen-12) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-12-Glosario)
+
+</div>
 
 ---
 

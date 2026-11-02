@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-07-Prologo) | [📚 Volumen 7](Volumen-07) | [Capítulo 2 ➡️](Volumen-07-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-07-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-07-Capitulo-02)
+
+</div>
 
 ---
 
@@ -190,9 +192,11 @@ A.Xel apretó el arma con más fuerza contra el cráneo de la mujer.
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-07-Prologo) | [📚 Volumen 7](Volumen-07) | [Capítulo 2 ➡️](Volumen-07-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-07-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-07-Capitulo-02)
+
+</div>
 
 ---
 

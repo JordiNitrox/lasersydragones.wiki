@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-05-Capitulo-08) | [📚 Volumen 5](Volumen-05) | [Capítulo 10 ➡️](Volumen-05-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-05-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-05-Capitulo-10)
+
+</div>
 
 ---
 
@@ -104,9 +106,11 @@ Marloc consultó el diario de viaje de hace trescientos años, con los ojos ilum
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-05-Capitulo-08) | [📚 Volumen 5](Volumen-05) | [Capítulo 10 ➡️](Volumen-05-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-05-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-05-Capitulo-10)
+
+</div>
 
 ---
 

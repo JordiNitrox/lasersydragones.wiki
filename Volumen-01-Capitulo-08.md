@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-01-Capitulo-07) | [📚 Volumen 1](Volumen-01) | [Capítulo 9 ➡️](Volumen-01-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-01-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-01-Capitulo-09)
+
+</div>
 
 ---
 
@@ -138,9 +140,11 @@ Con las armas discretamente ocultas bajo los abrigos y la música atronadora ret
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-01-Capitulo-07) | [📚 Volumen 1](Volumen-01) | [Capítulo 9 ➡️](Volumen-01-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-01-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-01-Capitulo-09)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-09-Nota-Editorial) | [📚 Volumen 9](Volumen-09) | [Capítulo 1 ➡️](Volumen-09-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-09-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-09-Capitulo-01)
+
+</div>
 
 ---
 
@@ -32,9 +34,11 @@ El eco de doce soles extinguidos comenzaba a vibrar en el aire contaminado de Eo
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-09-Nota-Editorial) | [📚 Volumen 9](Volumen-09) | [Capítulo 1 ➡️](Volumen-09-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-09-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-09-Capitulo-01)
+
+</div>
 
 ---
 

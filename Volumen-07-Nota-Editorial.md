@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 7](Volumen-07) | [Prólogo ➡️](Volumen-07-Prologo)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Prólogo** ➡️](Volumen-07-Prologo)
+
+</div>
 
 ---
 
@@ -42,9 +44,11 @@ El propósito de esta novelización es transformar la espontaneidad de la mesa d
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 7](Volumen-07) | [Prólogo ➡️](Volumen-07-Prologo)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Prólogo** ➡️](Volumen-07-Prologo)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-08-Capitulo-05) | [📚 Volumen 8](Volumen-08) | [Capítulo 7 ➡️](Volumen-08-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-08-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-08-Capitulo-07)
+
+</div>
 
 ---
 
@@ -186,9 +188,11 @@ Benrey, incorporándose trabajosamente del barro con un ojo morado y la pistola 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-08-Capitulo-05) | [📚 Volumen 8](Volumen-08) | [Capítulo 7 ➡️](Volumen-08-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-08-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-08-Capitulo-07)
+
+</div>
 
 ---
 

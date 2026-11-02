@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-14-Nota-Editorial) | [📚 Volumen 14](Volumen-14) | [Capítulo 1 ➡️](Volumen-14-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-14-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-14-Capitulo-01)
+
+</div>
 
 ---
 
@@ -38,9 +40,11 @@ La nave se estrellaba. El tiempo se agotaba. Y sobre las nubes de Nejeor VI, la 
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-14-Nota-Editorial) | [📚 Volumen 14](Volumen-14) | [Capítulo 1 ➡️](Volumen-14-Capitulo-01)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-14-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-14-Capitulo-01)
+
+</div>
 
 ---
 

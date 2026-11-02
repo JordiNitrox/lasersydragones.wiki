@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-10-Capitulo-11) | [📚 Volumen 10](Volumen-10) | [Glosario y Personajes ➡️](Volumen-10-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-10-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-10-Glosario)
+
+</div>
 
 ---
 
@@ -102,9 +104,11 @@ El navío desapareció en el abismo dimensional, dejando atrás las sombras de A
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 11](Volumen-10-Capitulo-11) | [📚 Volumen 10](Volumen-10) | [Glosario y Personajes ➡️](Volumen-10-Glosario)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 11**](Volumen-10-Capitulo-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Glosario y Personajes** ➡️](Volumen-10-Glosario)
+
+</div>
 
 ---
 

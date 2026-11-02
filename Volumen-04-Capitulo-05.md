@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-04-Capitulo-04) | [📚 Volumen 4](Volumen-04) | [Capítulo 6 ➡️](Volumen-04-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-04-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-04-Capitulo-06)
+
+</div>
 
 ---
 
@@ -224,9 +226,11 @@ El espacio exterior se rasgó en un destello de luz prismática, y la *Estrella 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-04-Capitulo-04) | [📚 Volumen 4](Volumen-04) | [Capítulo 6 ➡️](Volumen-04-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-04-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 4**](Volumen-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-04-Capitulo-06)
+
+</div>
 
 ---
 

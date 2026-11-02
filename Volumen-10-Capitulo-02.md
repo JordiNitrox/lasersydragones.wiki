@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-10-Capitulo-01) | [📚 Volumen 10](Volumen-10) | [Capítulo 3 ➡️](Volumen-10-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-10-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-10-Capitulo-03)
+
+</div>
 
 ---
 
@@ -145,9 +147,11 @@ Marloc caminaba al frente, con la capa ondeando al viento gélido. Sobre sus hom
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-10-Capitulo-01) | [📚 Volumen 10](Volumen-10) | [Capítulo 3 ➡️](Volumen-10-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-10-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 10**](Volumen-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-10-Capitulo-03)
+
+</div>
 
 ---
 

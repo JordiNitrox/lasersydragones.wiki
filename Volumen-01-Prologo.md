@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 1](Volumen-01) | [Capítulo 1 ➡️](Volumen-01-Capitulo-01)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-01-Capitulo-01)
+
+</div>
 
 ---
 
@@ -36,9 +38,11 @@ En diferentes sectores de este coloso de metal, cuatro destinos dispares —un t
 
 ---
 
-<p align="center">
-  ⬅️ *Inicio* | [📚 Volumen 1](Volumen-01) | [Capítulo 1 ➡️](Volumen-01-Capitulo-01)
-</p>
+<div align="center">
+
+[🏠 **Biblioteca (Home)**](Home) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 1**](Volumen-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 1** ➡️](Volumen-01-Capitulo-01)
+
+</div>
 
 ---
 

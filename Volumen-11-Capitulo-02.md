@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-11-Capitulo-01) | [📚 Volumen 11](Volumen-11) | [Capítulo 3 ➡️](Volumen-11-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-11-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-11-Capitulo-03)
+
+</div>
 
 ---
 
@@ -108,9 +110,11 @@ Gerty, que marchaba detrás cargando dos pesados baúles de repuestos sobre sus 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 1](Volumen-11-Capitulo-01) | [📚 Volumen 11](Volumen-11) | [Capítulo 3 ➡️](Volumen-11-Capitulo-03)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 1**](Volumen-11-Capitulo-01) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 3** ➡️](Volumen-11-Capitulo-03)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-07-Capitulo-04) | [📚 Volumen 7](Volumen-07) | [Capítulo 6 ➡️](Volumen-07-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-07-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-07-Capitulo-06)
+
+</div>
 
 ---
 
@@ -124,9 +126,11 @@ Desde una galería lateral que conectaba con la segunda entrada de la caverna, u
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-07-Capitulo-04) | [📚 Volumen 7](Volumen-07) | [Capítulo 6 ➡️](Volumen-07-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-07-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 7**](Volumen-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-07-Capitulo-06)
+
+</div>
 
 ---
 

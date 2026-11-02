@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-06-Capitulo-06) | [📚 Volumen 6](Volumen-06) | [Capítulo 8 ➡️](Volumen-06-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-06-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-06-Capitulo-08)
+
+</div>
 
 ---
 
@@ -74,9 +76,11 @@ La semi-drow se detuvo en seco al leer la pantalla. Sus ojos lilas se abrieron c
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-06-Capitulo-06) | [📚 Volumen 6](Volumen-06) | [Capítulo 8 ➡️](Volumen-06-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-06-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-06-Capitulo-08)
+
+</div>
 
 ---
 

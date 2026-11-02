@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 14](Volumen-05-Capitulo-14) | [📚 Volumen 5](Volumen-05) | [Vol 6 (Nota Editorial) ➡️](Volumen-06-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 14**](Volumen-05-Capitulo-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 6 (Nota Editorial)** ➡️](Volumen-06-Nota-Editorial)
+
+</div>
 
 ---
 
@@ -122,9 +124,11 @@ Aventurero que exploró Ukulam hace más de trescientos años. Su diario de viaj
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 14](Volumen-05-Capitulo-14) | [📚 Volumen 5](Volumen-05) | [Vol 6 (Nota Editorial) ➡️](Volumen-06-Nota-Editorial)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 14**](Volumen-05-Capitulo-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Vol 6 (Nota Editorial)** ➡️](Volumen-06-Nota-Editorial)
+
+</div>
 
 ---
 

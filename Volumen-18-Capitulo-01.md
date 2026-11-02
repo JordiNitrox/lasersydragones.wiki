@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-18-Nota-Editorial) | [📚 Volumen 18](Volumen-18) | [Capítulo 2 ➡️](Volumen-18-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-18-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-18-Capitulo-02)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Llegada al sistema de las Doce Puertas. Paisaje cósmico colosal: anillos de ant
 
 ---
 
-<p align="center">
-  [⬅️ Nota Editorial](Volumen-18-Nota-Editorial) | [📚 Volumen 18](Volumen-18) | [Capítulo 2 ➡️](Volumen-18-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Nota Editorial**](Volumen-18-Nota-Editorial) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-18-Capitulo-02)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-15-Capitulo-03) | [📚 Volumen 15](Volumen-15) | [Capítulo 5 ➡️](Volumen-15-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-15-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-15-Capitulo-05)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Combate táctico en la nave central del templo. Nigromantes de Eox intentan corr
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-15-Capitulo-03) | [📚 Volumen 15](Volumen-15) | [Capítulo 5 ➡️](Volumen-15-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-15-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-15-Capitulo-05)
+
+</div>
 
 ---
 

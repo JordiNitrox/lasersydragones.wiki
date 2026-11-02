@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-11-Capitulo-02) | [📚 Volumen 11](Volumen-11) | [Capítulo 4 ➡️](Volumen-11-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-11-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-11-Capitulo-04)
+
+</div>
 
 ---
 
@@ -102,9 +104,11 @@ Marloc y A.Xel hicieron el ademán de desenfundar, pero Triel alzó una mano con
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 2](Volumen-11-Capitulo-02) | [📚 Volumen 11](Volumen-11) | [Capítulo 4 ➡️](Volumen-11-Capitulo-04)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 2**](Volumen-11-Capitulo-02) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 11**](Volumen-11) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 4** ➡️](Volumen-11-Capitulo-04)
+
+</div>
 
 ---
 

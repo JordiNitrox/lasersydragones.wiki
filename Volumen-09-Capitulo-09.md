@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-09-Capitulo-08) | [📚 Volumen 9](Volumen-09) | [Capítulo 10 ➡️](Volumen-09-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-09-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-09-Capitulo-10)
+
+</div>
 
 ---
 
@@ -134,9 +136,11 @@ Marloc Boosmar se ajustó la capa sobre los hombros, mirando hacia la salida de 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-09-Capitulo-08) | [📚 Volumen 9](Volumen-09) | [Capítulo 10 ➡️](Volumen-09-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-09-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-09-Capitulo-10)
+
+</div>
 
 ---
 

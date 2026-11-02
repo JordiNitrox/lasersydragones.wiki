@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-13-Capitulo-08) | [📚 Volumen 13](Volumen-13) | [Capítulo 10 ➡️](Volumen-13-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-13-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-13-Capitulo-10)
+
+</div>
 
 ---
 
@@ -108,9 +110,11 @@ Estaba lista para la batalla final.
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 8](Volumen-13-Capitulo-08) | [📚 Volumen 13](Volumen-13) | [Capítulo 10 ➡️](Volumen-13-Capitulo-10)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 8**](Volumen-13-Capitulo-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 10** ➡️](Volumen-13-Capitulo-10)
+
+</div>
 
 ---
 

@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-18-Capitulo-05) | [📚 Volumen 18](Volumen-18) | [Capítulo 7 ➡️](Volumen-18-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-18-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-18-Capitulo-07)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Infiltración en las galerías energéticas de la Puerta. Zivok y Triel colocan 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 5](Volumen-18-Capitulo-05) | [📚 Volumen 18](Volumen-18) | [Capítulo 7 ➡️](Volumen-18-Capitulo-07)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 5**](Volumen-18-Capitulo-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 18**](Volumen-18) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 7** ➡️](Volumen-18-Capitulo-07)
+
+</div>
 
 ---
 

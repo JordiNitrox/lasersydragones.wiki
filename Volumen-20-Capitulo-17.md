@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 16](Volumen-20-Capitulo-16) | [📚 Volumen 20](Volumen-20) | [Capítulo 18 ➡️](Volumen-20-Capitulo-18)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 16**](Volumen-20-Capitulo-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 20**](Volumen-20) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 18** ➡️](Volumen-20-Capitulo-18)
+
+</div>
 
 ---
 
@@ -30,9 +32,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 16](Volumen-20-Capitulo-16) | [📚 Volumen 20](Volumen-20) | [Capítulo 18 ➡️](Volumen-20-Capitulo-18)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 16**](Volumen-20-Capitulo-16) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 20**](Volumen-20) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 18** ➡️](Volumen-20-Capitulo-18)
+
+</div>
 
 ---
 

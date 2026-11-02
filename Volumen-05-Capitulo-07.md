@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-05-Capitulo-06) | [📚 Volumen 5](Volumen-05) | [Capítulo 8 ➡️](Volumen-05-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-05-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-05-Capitulo-08)
+
+</div>
 
 ---
 
@@ -88,9 +90,11 @@ A.Xel recargó su arma y miró hacia la galería que conducía a las cámaras in
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 6](Volumen-05-Capitulo-06) | [📚 Volumen 5](Volumen-05) | [Capítulo 8 ➡️](Volumen-05-Capitulo-08)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 6**](Volumen-05-Capitulo-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 8** ➡️](Volumen-05-Capitulo-08)
+
+</div>
 
 ---
 

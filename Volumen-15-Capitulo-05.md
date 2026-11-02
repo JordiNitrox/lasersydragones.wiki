@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-15-Capitulo-04) | [📚 Volumen 15](Volumen-15) | [Capítulo 6 ➡️](Volumen-15-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-15-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-15-Capitulo-06)
+
+</div>
 
 ---
 
@@ -45,9 +47,11 @@ Recuperación del núcleo de energía del templo. Triel repara los estabilizador
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 4](Volumen-15-Capitulo-04) | [📚 Volumen 15](Volumen-15) | [Capítulo 6 ➡️](Volumen-15-Capitulo-06)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 4**](Volumen-15-Capitulo-04) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 15**](Volumen-15) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 6** ➡️](Volumen-15-Capitulo-06)
+
+</div>
 
 ---
 

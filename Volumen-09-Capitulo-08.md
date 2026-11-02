@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-09-Capitulo-07) | [📚 Volumen 9](Volumen-09) | [Capítulo 9 ➡️](Volumen-09-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-09-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-09-Capitulo-09)
+
+</div>
 
 ---
 
@@ -174,9 +176,11 @@ Marloc no pudo responder. Con la mirada perdida en el suelo ensangrentado y el e
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-09-Capitulo-07) | [📚 Volumen 9](Volumen-09) | [Capítulo 9 ➡️](Volumen-09-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-09-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 9**](Volumen-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-09-Capitulo-09)
+
+</div>
 
 ---
 

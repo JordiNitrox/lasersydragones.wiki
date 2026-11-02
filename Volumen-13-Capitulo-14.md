@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-13-Capitulo-13) | [📚 Volumen 13](Volumen-13) | [Capítulo 15 ➡️](Volumen-13-Capitulo-15)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-13-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 15** ➡️](Volumen-13-Capitulo-15)
+
+</div>
 
 ---
 
@@ -106,9 +108,11 @@ A través del ventanal, la Deriva continuaba fluyendo en su torbellino de colore
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 13](Volumen-13-Capitulo-13) | [📚 Volumen 13](Volumen-13) | [Capítulo 15 ➡️](Volumen-13-Capitulo-15)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 13**](Volumen-13-Capitulo-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 15** ➡️](Volumen-13-Capitulo-15)
+
+</div>
 
 ---
 

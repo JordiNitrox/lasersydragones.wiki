@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-08-Capitulo-07) | [📚 Volumen 8](Volumen-08) | [Capítulo 9 ➡️](Volumen-08-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-08-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-08-Capitulo-09)
+
+</div>
 
 ---
 
@@ -260,9 +262,11 @@ Las luces de emergencia de la oficina parpadearon, tiñendo la sala de un color 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 7](Volumen-08-Capitulo-07) | [📚 Volumen 8](Volumen-08) | [Capítulo 9 ➡️](Volumen-08-Capitulo-09)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 7**](Volumen-08-Capitulo-07) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 8**](Volumen-08) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 9** ➡️](Volumen-08-Capitulo-09)
+
+</div>
 
 ---
 

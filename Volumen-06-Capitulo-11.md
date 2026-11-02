@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-06-Capitulo-10) | [📚 Volumen 6](Volumen-06) | [Capítulo 12 ➡️](Volumen-06-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-06-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-06-Capitulo-12)
+
+</div>
 
 ---
 
@@ -80,9 +82,11 @@ Desde las plantas inferiores, el aullido atronador de sirenas de alarma general 
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 10](Volumen-06-Capitulo-10) | [📚 Volumen 6](Volumen-06) | [Capítulo 12 ➡️](Volumen-06-Capitulo-12)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 10**](Volumen-06-Capitulo-10) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 6**](Volumen-06) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 12** ➡️](Volumen-06-Capitulo-12)
+
+</div>
 
 ---
 

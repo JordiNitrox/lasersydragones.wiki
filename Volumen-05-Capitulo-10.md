@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-05-Capitulo-09) | [📚 Volumen 5](Volumen-05) | [Capítulo 11 ➡️](Volumen-05-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-05-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-05-Capitulo-11)
+
+</div>
 
 ---
 
@@ -96,9 +98,11 @@ Con paso firme y los ojos fijos en las alturas, el pelotón comenzó la ascensi�
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-05-Capitulo-09) | [📚 Volumen 5](Volumen-05) | [Capítulo 11 ➡️](Volumen-05-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-05-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 5**](Volumen-05) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-05-Capitulo-11)
+
+</div>
 
 ---
 

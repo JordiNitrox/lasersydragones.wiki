@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-13-Capitulo-09) | [📚 Volumen 13](Volumen-13) | [Capítulo 11 ➡️](Volumen-13-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-13-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-13-Capitulo-11)
+
+</div>
 
 ---
 
@@ -100,9 +102,11 @@ Benrey se detuvo ante la compuerta, con la respiración entrecortada y la mano a
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 9](Volumen-13-Capitulo-09) | [📚 Volumen 13](Volumen-13) | [Capítulo 11 ➡️](Volumen-13-Capitulo-11)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 9**](Volumen-13-Capitulo-09) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 13**](Volumen-13) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 11** ➡️](Volumen-13-Capitulo-11)
+
+</div>
 
 ---
 

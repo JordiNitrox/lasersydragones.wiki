@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-14-Prologo) | [📚 Volumen 14](Volumen-14) | [Capítulo 2 ➡️](Volumen-14-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-14-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-14-Capitulo-02)
+
+</div>
 
 ---
 
@@ -138,9 +140,11 @@ Benrey se secó la mejilla con el dorso de la pata, respiró hondo y tomó asien
 
 ---
 
-<p align="center">
-  [⬅️ Prólogo](Volumen-14-Prologo) | [📚 Volumen 14](Volumen-14) | [Capítulo 2 ➡️](Volumen-14-Capitulo-02)
-</p>
+<div align="center">
+
+[⬅️ **Prólogo**](Volumen-14-Prologo) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 2** ➡️](Volumen-14-Capitulo-02)
+
+</div>
 
 ---
 

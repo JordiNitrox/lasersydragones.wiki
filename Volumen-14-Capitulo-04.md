@@ -2,9 +2,11 @@
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-14-Capitulo-03) | [📚 Volumen 14](Volumen-14) | [Capítulo 5 ➡️](Volumen-14-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-14-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-14-Capitulo-05)
+
+</div>
 
 ---
 
@@ -94,9 +96,11 @@ Benrey intercambió una mirada de complicidad con Triel y A.Xel:
 
 ---
 
-<p align="center">
-  [⬅️ Capítulo 3](Volumen-14-Capitulo-03) | [📚 Volumen 14](Volumen-14) | [Capítulo 5 ➡️](Volumen-14-Capitulo-05)
-</p>
+<div align="center">
+
+[⬅️ **Capítulo 3**](Volumen-14-Capitulo-03) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [📚 **Volumen 14**](Volumen-14) &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp; [**Capítulo 5** ➡️](Volumen-14-Capitulo-05)
+
+</div>
 
 ---
 
