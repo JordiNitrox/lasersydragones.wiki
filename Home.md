@@ -34,11 +34,11 @@ Para disfrutar de la historia, puedes avanzar capítulo a capítulo directamente
 | **12** | **[El Pecio de la Oscuridad](Volumen-12)** | *La Odisea de La Galway I: El Pecio de la Oscuridad* | Episodios 136 al 147 | [Leer ▶️](Volumen-12-Prologo) |
 | **13** | **[El Laberinto de los Lovelorn](Volumen-13)** | *La Odisea de La Galway II: El Laberinto de los Lovelorn* | Episodios 148 al 162 | [Leer ▶️](Volumen-13-Prologo) |
 | **14** | **[La Ciudadela de Istamak](Volumen-14)** | *Las Nubes Arruinadas I: La Ciudadela de Istamak* | Episodios 163 al 173 | [Leer ▶️](Volumen-14-Prologo) |
-| **15** | **[La Forja Kishalee](Volumen-15)** | *Las Nubes Arruinadas II: La Forja Kishalee* | Episodios 174 al 185 | [Leer ▶️](Volumen-15-Capitulo-01) |
-| **16** | **[El Secreto de la Deriva](Volumen-16)** | *Las Nubes Arruinadas III: El Secreto de la Deriva* | Episodios 186 al 201 | [Leer ▶️](Volumen-16-Capitulo-01) |
-| **17** | **[La Nave de Besmara](Volumen-17)** | *La Conexión de los Doce Soles I* | Episodios 202 a 222 | [Leer ▶️](Volumen-17-Capitulo-01) |
-| **18** | **[Los Doce Soles](Volumen-18)** | *La Conexión de los Doce Soles II* | Episodios 223 al 235 | [Leer ▶️](Volumen-18-Capitulo-01) |
-| **19** | **[La Decimotercera Puerta](Volumen-19)** | *Hacia el Núcleo Estelar* | Episodios 236 al 249 | [Leer ▶️](Volumen-19-Capitulo-01) |
+| **15** | **[La Forja Kishalee](Volumen-15)** | *Las Nubes Arruinadas II: La Forja Kishalee* | Episodios 174 al 185 | [Leer ▶️](Volumen-15-Prologo) |
+| **16** | **[El Secreto de la Deriva](Volumen-16)** | *Las Nubes Arruinadas III: El Secreto de la Deriva* | Episodios 186 al 201 | [Leer ▶️](Volumen-16-Prologo) |
+| **17** | **[La Nave de Besmara](Volumen-17)** | *La Conexión de los Doce Soles I* | Episodios 202 a 222 | [Leer ▶️](Volumen-17-Prologo) |
+| **18** | **[Los Doce Soles](Volumen-18)** | *La Conexión de los Doce Soles II* | Episodios 223 al 235 | [Leer ▶️](Volumen-18-Prologo) |
+| **19** | **[La Decimotercera Puerta](Volumen-19)** | *Hacia el Núcleo Estelar* | Episodios 236 al 249 | [Leer ▶️](Volumen-19-Prologo) |
 | **20** | **[El Imperio de los Huesos](Volumen-20)** | *El Asalto Final* | Episodios 250 al 272 | [Leer ▶️](Volumen-20-Capitulo-01) |
 
 ---

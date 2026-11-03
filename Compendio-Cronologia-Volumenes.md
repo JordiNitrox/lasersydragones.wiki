@@ -252,6 +252,134 @@ Tras superar la odisea del pecio eoxiano, la tripulación regresa a Kairos para 
 
 Allí, los primitivos **Kish** —herederos biológicamente degradados del glorioso Imperio Kishalee— libran una guerra fratricida: el caudillo tradicionalista Tavet ha sido corrompido por el Culto del Devorador, mientras la anciana Sacerdotisa **Zal** resiste guiada por las profecías de «El Extraño» (ecos dimensionales de la voz de Marloc emitidos por la Esfera). Tras rescatar al joven explorador Tark de una serpiente gigante Acrochor y declinar Triel con templanza una oferta de comisión del Oficial León, el grupo (Benrey, Triel, A.Xel, Zivok y Gerty) emprende la búsqueda de las dos Llaves Maestras de Istamak. Tras infiltrarse en los cubículos de los cultistas y hallar propaganda nihilista de Syd Velch (Roger Welch) y un mensaje para A.Xel del hijo de Éclair, la tripulación asalta el **Laberinto de los Fantasmas** (Museo) para extraer la Primera Llave cuántica y purga las aberraciones regeneradas en la **Casa del Renacimiento** (Centro Médico). En su sanctasanctórum, Benrey medita con el Cristal de Habilidad MK 2 alcanzando Carisma 22 y transformándose en un líder sabio, paciente y magnético, asegurando la Segunda Llave biológica antes de lanzar el asalto definitivo contra el santuario de La Forja.
 
+---
+
+### Volumen 15: La Forja Kishalee
+*Subtítulo:* **Las Nubes Arruinadas II: La Forja Kishalee**  
+*Episodios adaptados:* **174 al 185**  
+*Extensión:* 12 Capítulos + Nota Editorial y Prólogo + Glosario y Personajes (70 páginas en PDF, 20.684 palabras)
+
+#### Sinopsis General:
+Con las dos Llaves Maestras de Istamak en su poder y el santuario de La Forja sellado bajo una barrera de fuerza impenetrable, la tripulación de la *Estrella Errante* encara los preparativos tácticos y el asalto final a las profundidades de la metrópoli precursora de Nejeor VI:
+
+1. **La Máquina del Milagro (Ep. 174):** Zivok ingresa en la cápsula de regeneración médica kishalee calibrada por Triel. La bio-restauración celular reconstruye sus pulmones calcinados y articulaciones artríticas, curando el deterioro de décadas de minería y liberándolo definitivamente de la dependencia de sus 65 pastillas diarias. Benrey sintoniza el Cristal de Habilidad MK 2, experimentando una profunda expansión mística que eleva su Carisma a 22.
+2. **Sagrada Selección (Ep. 175):** La tripulación organiza el inventario tecnológico recuperado. Benrey asimila el majestuoso Arco de Caza Kish, Gerty empuña una pesada hacha bélica kishalee, y Triel lidera las deliberaciones estratégicas para equiparse ante el asedio al santuario.
+3. **El Episodio de A.Xel (Ep. 176):** A.Xel 42 acopla en su muñeca izquierda el *Guantelete de Almacenamiento* (*Glove of Storing*) kishalee, dominando la desmaterialización cuántica de armamento en microsegundos. En la soledad del campamento, graba una conmovedora transmisión holográfica cifrada para su hermana Éclair en *Ex Novo*, afirmando que los lazos de tripulación son su verdadera familia elegida.
+4. **El Encuentro Aleatorio (Ep. 177):** En las ruinas exteriores de Istamak, la expedición repele una emboscada de carroñeros y bestias nativas, poniendo a prueba los nuevos implantes de visión térmica y calibrando la sincronización de fuego entre el arco de Benrey y la vanguardia de Gerty.
+5. **Esporas en la Niebla (Ep. 178):** Incursión a través de los jardines fósiles y pasajes de ventilación cubiertos de vegetación fúngica bioluminiscente. Triel guía al grupo sorteando bolsas de esporas alucinógenas y filtrando las toxinas de amoníaco que emanan del abismo gaseoso.
+6. **Sinergia Letal (Ep. 179):** Ataque coordinado contra un nido de depredadores del gas en las terrazas derruidas. La combinación del *Void Hammer* de Gerty inmovilizando objetivos y los disparos certeros de A.Xel y Benrey demuestra una sinergia marcial impecable.
+7. **La Huella de la Maquinaria (Ep. 180):** Infiltración táctica en el complejo blindado de SecuriTech en busca de equipo de asedio. Desactivan compuertas selladas y neutralizan torretas automatizadas de defensa kishalee, asegurando el valioso sensor de movimiento militar.
+8. **El Colapso de SecuriTech (Ep. 181):** La estructura del edificio cede tras una violenta detonación. Un colosal derrumbe sepulta a Zivok bajo doscientas unidades de escombros (*bulk*). Benrey y Triel rastrean su señal vital con el sensor de movimiento y dirigen una excavación desesperada contra reloj. Al ser rescatado de la asfixia, el enano, conmovido por la lealtad absoluta de sus compañeros, revela por primera vez su verdadero nombre y linaje de clan: **Zivok Jard**.
+9. **El Discurso del Bastón (Ep. 182):** Gran asamblea en la plaza central de Istamak convocada por la Sacerdotisa Zal. Con su Carisma potenciado a 22, Benrey empuña el bastón tribal y pronuncia una oratoria monumental que transforma la conciencia de los kish, desmontando las supersticiones ancestrales mediante el valor del conocimiento científico y uniendo a la tribu en apoyo a la tripulación.
+10. **Fosas del Destino (Ep. 183):** Con la guía de la cazadora Tzayl, el equipo desciende mediante arneses *Line Grappler* cuarenta metros por una fosa vertical hacia el búnker subterráneo sellado bajo La Forja, dejando atrás la atmósfera cobriza de la superficie.
+11. **Canon de Acero (Ep. 184):** Exploración de las sentinas húmedas y oxidadas del nivel sub-40. Una masa gelatinosa gigante, el *Limo Carroñero*, embosca al grupo atrapando a Gerty en sus enzimas hipercorrosivas. Triel reconfigura su fusil a una frecuencia de resonancia sónica armónica, desintegrando a la masa ácida justo a tiempo para salvar el blindaje del meca.
+12. **El Búnker Olvidado (Ep. 185):** Apertura de la compuerta hexagonal sellada que conduce a la bóveda de contención planar de La Forja. Cuatro Elementales Mayores primordiales (Tierra, Aire, Fuego y Agua) emergen de sus cámaras de aislamiento atacando en masa. Tras una batalla épica donde Gerty y Zivok contienen al coloso de roca y fuego mientras A.Xel y Benrey abaten a las manifestaciones de aire y agua, la tripulación purga la bóveda y asegura el acceso al sanctasanctórum superior de La Forja, donde la vanguardia del Devorador descifra las coordenadas finales.
+
+---
+
+### Volumen 16: El Secreto de la Deriva
+*Subtítulo:* **Volumen XVI · El Corazón del Padre I: El Secreto de la Deriva**  
+*Episodios adaptados:* **186 al 201**  
+*Extensión:* 16 Capítulos + Nota Editorial y Prólogo + Glosario y Personajes (62 páginas en PDF)
+
+#### Sinopsis General:
+Tras penetrar en los niveles administrativos y el santuario superior de La Forja kishalee en Nejeor VI, la tripulación libra batallas decisivas antes de replegarse a Kairos y preparar el salto al Maelstrom:
+1. **Ridículo en el Cubículo (Ep. 186):** Infiltración en los cubículos de oficina de La Forja; emboscada de la cazadora Tzaythe y sus eolis domesticados; Triel cae de una mampara a 4 HP y Zivok interpone su escudo para salvarla.
+2. **La Señora de los Aliolis (Ep. 187):** Zivok quiebra el cuello de Tzaythe con un golpe crítico de martillo de vacío; primeros auxilios a Triel; hallazgo del acceso secreto tras un tapiz kishalee que conduce a la gran biblioteca.
+3. **Xavra Dios (Ep. 188):** Descenso a la monumental biblioteca circular de dos pisos; enfrentamiento con el campeón solariano Xavra y sus tiradores; Xavra desata un cono gravitatorio de ralentización aplastante.
+4. **Dios Xavra (Ep. 189):** Supernova de Xavra; Zivok cae a 0 HP; Triel logra un 20 natural con su rifle sónico sobrecargado (79 puntos de daño), partiendo en dos al coloso; Null-9 y Syd Velch destruyen el Portal Estelar; A.Xel rescata al joven monje Éclair y lo bautiza como **Charlotte E2**.
+5. **La Telaraña de Charlotte (Ep. 190):** Nivel 9 de la tripulación; revelación de la Guerra Sivv-Kishalee y el encierro del Degenerador en los Doce Soles; Triel expone el mito de la nave de Besmara robada por Keiden Ashton en el Maelstrom como única vía sin balizas de la Deriva.
+6. **Escape de Nejeor (Ep. 191):** Benrey vuela en retropropulsor hacia la tribu de Tzayl; los kish arrastran la turbina de plasma a la *Estrella Errante*; emotiva despedida; despegue por la atmósfera tóxica y llegada a Kairos, bloqueado por flotas de Protectores, Caballeros de Golarion, corsarios y drow.
+7. **Yo Soy tu Amigobling Fiel (Ep. 192):** Los goblins Willy y Naru entregan despacho de León vestidos con uniformes gigantes de los Protectores; visita a Marloc y Ángela embarazada; Kairos interroga a Triel sobre su identidad; mercenarios de Anita emboscan al grupo pero son ejecutados por comandos drow de la Matriarca **Alistrav Istrav**.
+8. **Abuelita Dime Tú (Ep. 193):** Alistrav revela que la nobleza de la Casa Istrav fue un fraude creado por ella siendo semi-drow tras la Brecha, y que manipuló a Keiden Ashton; Triel rechaza las ampollas de transmutación y a su abuela; emisarios no muertos de Eox tocan a la puerta de Marloc.
+9. **Se Me Subió el Muerto (Ep. 194):** Benrey intimida a los emisarios de Eox con una tirada de 38; baños térmicos de descanso; visita a *El Cuerno Oscuro* donde la teleserie de Keiden Ashton desata una discusión con piratas borrachos.
+10. **Todos Somos Keiden (Ep. 195):** Batalla campal en la taberna pirata; Charlotte deslumbra con artes marciales; Benrey y Gerty improvisan armas; la dueña Brangulya calma la trifulca con un extintor y relata la distorsión temporal del Maelstrom con Keiden; León planifica en la balconada con un Caballero de Golarion.
+11. **Dos Hombres, un Camino (Ep. 196):** Triel se reúne con León en la suite 223, entregando datos filtrados de La Forja para proteger a los kish; invitaciones al baby shower de Ángela; cálculos de navegación para viajar a Daline 3.
+12. **Mamma Mia (Ep. 197):** Llegada al mundo acuático Daline 3; Charlotte camina descalzo por la arena; la guardiana Altea les muestra la estatua de **A1** con el rostro idéntico de A.Xel; revelación del chasis de 600 años y el pasado de Ashera (Null-9).
+13. **El Episodio de la Playa (Ep. 198):** Emancipación espiritual de Charlotte; descanso y confidencias en la orilla del mar; despegue hacia el sector Nejeor, donde son interceptados por un crucero de guerra de la **Legión del Fuego en el Cielo**.
+14. **Láser y Dragón (Ep. 199):** Shirka proclama su autonomía como ser vivo; Benrey usa su código de centurión para forzar un juicio por armas; combate en el hangar contra legionarios dragonkin; Triel defiende a Benrey ante el Comandante Samanis, quien capitula y reconoce la libertad de la tripulación.
+15. **De un Monstruo a Otro (Ep. 200):** Emotivo festejo prenatal (episodio 200) de Marloc y Ángela en Kairos; entrega del cochecito flotante tipo Grogu por Benrey; duelo melancólico de Olivia por Marlene; el tenso brindis de whisky entre Ambrose Boosmar y Marloc («de monstruo a monstruo») confrontando los enigmas de la amnesia dimensional y sellando el apoyo incondicional de los fundadores.
+16. **El As Bajo la Manga (Ep. 201):** Triel responde con entereza ante Kairos proclamándose libre y soberana de su destino; conexión de la Piedra Corazón y sobrecarga cuántica; doloroso sacrificio de Gerty, cuya matriz es descargada en el núcleo; apertura del portal hacia el Maelstrom; ataque de la bestia interdimensional; escape magistral de A.Xel con 20 natural de pilotaje; salto dimensional en la oscuridad y despertar consciente de Gerty en las consolas de la nave.
+
+### Volumen 17: La Nave de Besmara
+*Subtítulo:* **Volumen XVII · El Corazón del Padre II: La Nave de Besmara**  
+*Episodios adaptados:* **202 al 222**  
+*Extensión:* 21 Capítulos + Nota Editorial y Prólogo + Glosario y Personajes (81 páginas en PDF)
+
+#### Sinopsis General:
+Tras penetrar en las corrientes turbulentas del Maelstrom dimensional para rescatar al padre biológico de Triel, la tripulación sufre los efectos delirantes del caos antes de abordar el pecio corsario bendecido por la diosa pirata Besmara:
+1. **Un ¿Viernes? de Locos (Ep. 202):** La marea del Maelstrom transmuta la *Estrella Errante* e intercambia los cuerpos de la tripulación (A.Xel en Benrey, Benrey en Marloc, Marloc en Triel, Triel en A.Xel, Shirka en Charlotte, Charlotte en la nave y Kairos en Gerty). Triel construye la Brújula de Caos mientras Benrey malgasta proyectiles mágicos; exploran el hangar fractal y sufren una distorsión hacia la clínica donde Ángela Boosmar está de parto con un médico molusco, escapando por el ojo de unas tijeras hacia una taberna donde dos corsarios mutan en sirenas serpiente.
+2. **Se Viene el Culebrón (Ep. 203):** Combate en la taberna con la estatua de Keiden Ashton contra las dos sirenas corsarias de cola de reptil. Triel ataca con el *polclop*, Marloc activa la *resilient jacket*, A.Xel dispara con el arco y Benrey lanza proyectiles luminosos, hasta que Kairos/Gerty asesta un golpe crítico de oportunidad que destruye la amenaza y disuelve la ilusión.
+3. **La Sombra del Cuervo (Ep. 204):** Cesan las distorsiones y las conciencias regresan a sus propios cuerpos. Atracan en el navío viviente de Besmara; A.Xel detecta que una fragata de asalto drow de la Casa Istrav ha atracado horas antes en el sector opuesto.
+4. **Esto me Parece Familiar (Ep. 205):** Avance por galerías desgarradas; Triel reconoce la carnicería metódica de la Guardia Negra de Apostae y deduce que su hermanastra Jhidel comanda la expedición para asesinar a Keiden Ashton.
+5. **King Golarian vs Los Atómicos (Ep. 206):** Una cámara de recreo psicoplástica proyecta una batalla delirante de monstruos colosales (King Golarian) inspirada en viejas películas de celuloide que embosca al equipo.
+6. **Splinter Axcell (Ep. 207):** Infiltración de sigilo acrobático de A.Xel a través de vigas superiores y conductos de ventilación; la androide sabotea las consolas de vigilancia drow y marca la ruta de avance.
+7. **El Poder de Jhidel (Ep. 208):** Emboscada en una encrucijada bioluminiscente; tiroteo cruzado contra los comandos de élite de Apostae y despliegue del letal arsenal tecno-mágico de Jhidel Istrav.
+8. **Triel vs Jhidel (la Revancha) (Ep. 209):** Duelo a muerte directo entre las dos hermanas; Triel incapacita a Jhidel con un disparo de sobrecarga sónica y le perdona la vida, rompiendo la cadena de odio y desprecio aristocrático de su casa natal.
+9. **A Mi Hermana con Cariño (Ep. 210):** Expulsión deshonrada de los invasores drow; Triel renuncia públicamente al estigma de la nobleza de Apostae y abraza su lealtad eterna a la *Estrella Errante*.
+10. **Elemental Mi Querido Marloc (Ep. 211):** La maleabilidad psicoplástica del pecio proyecta una simulación en blanco y negro de novela negra de los años 40; Marloc lidera la investigación con gabardina entre callejones y pistas humeantes.
+11. **Llamada Mortal (Ep. 212):** Una ventisca helada congela las mamparas; en medio de la tormenta, una cabina telefónica timbra transmitiendo las últimas palabras conscientes de Keiden Ashton.
+12. **¡Caracoles amigos! (Ep. 213):** Contacto pacífico con una colonia de caracoles gigantes bioeléctricos de psicoplástico; Benrey los domestica compartiendo raciones y adoptando al molusco Panquecito.
+13. **Los Psicoplásticos son Inevitables (Ep. 214):** Fractura geométrica en el tejido de la nave; runas de ley inquebrantable anuncian la irrupción dimensional de Axis.
+14. **Nadie Espera la Inevitable Inquisición (Ep. 215):** Un Inevitable de Axis (Kolyarut de oro y engranajes) se manifiesta para juzgar a Marloc Boosmar por violar las leyes del orden natural al haber alterado el destino de Amelie.
+15. **Marloc - El Juicio Final (Ep. 216):** El Inevitable abre un portal temporal donde Olivia y Amelie llaman a Marloc; el tecnomante, en un acto supremo de redención, rechaza volver al pasado para abrazar a Ángela, a su hija recién nacida y a sus hermanos de armas. El Inevitable inclina la cabeza y se retira en paz.
+16. **Triel, Eres un Caos (Ep. 217):** Colapso de los amortiguadores gravitatorios; Triel despliega maniobras acrobáticas en gravedad cero navegando corrientes de fluido psicoplástico hirviente.
+17. **Los Atómicos y el Multiverso de la Locura (Ep. 218):** Combate definitivo ante las compuertas del puente de mando contra quimeras oníricas nacidas del Maelstrom, combinando el fuego de Kairos y los rifles de precisión.
+18. **Keiden Ashton (Ep. 219):** Apertura de la cámara central sagrada de Besmara; en el altar de mando hallan el cuerpo consumido y comatoso de Keiden Ashton, al borde del colapso biológico.
+19. **El Corazón del Padre (Ep. 220):** Triel extrae la Piedra Corazón y realiza una intervención quirúrgica dividiendo la gema entre el reactor y el esternón de su padre humano; la sintonía planar despierta a Keiden y padre e hija se funden en un llanto sanador.
+20. **Piratas a la Plancha (Ep. 221):** Keiden revela que se refugió en el pecio para despistar a los asesinos de Apostae y proteger la vida de Triel; banquete corsario improvisado en el puente con risas y celebraciones.
+21. **Tintineo Intenso (Ep. 222):** La diosa pirata Besmara exige su tributo de salida; Keiden y Triel entregan un botín ceremonial de monedas antiguas, y tras la bendición de la deidad corsaria, la nave salta a máxima potencia rumbo a la Puerta de los Doce Soles.
+
+---
+
+### Volumen 18: Los Doce Soles
+*Subtítulo:* **Volumen XVIII · La Decimotercera Puerta I: Los Doce Soles**  
+*Episodios adaptados:* **223 al 235**  
+*Extensión:* 13 Capítulos + Nota Editorial y Prólogo + Glosario y Personajes (66 páginas en PDF)
+
+#### Sinopsis General:
+Tras emerger del Maelstrom, la tripulación de la *Estrella Errante* encara la infiltración de un asesino de la infoesfera antes de alcanzar el prodigio estelar de los Doce Soles y descender a una estación biosférica kishalee repleta de enigmas sobre el origen de A.Xel:
+1. **El Tintineo se Intensifica (Ep. 223):** El Hombre Tintineante y sus sombras ectoplásmicas acechan en los conductos; la tripulación tiende una trampa en los camarotes apagando las luces; combate claustrofóbico y ataque de ácido contra A.Xel.
+2. **En el Espacio Nadie Te Puede Oír Tintinear (Ep. 224):** Duelo cerrado en el pasillo; Kairos traba combate con sables lunares frente a granadas y espadas; Triel hackea los servos del intruso con su *Custom Rig*; Benrey ordena a Shirka un giro brusco de 90° que rompe el tubo de acople y la descompresión expulsa al Hombre Tintineante al vacío exterior, donde se congela al instante.
+3. **Ponce de Ratón (Ep. 225):** Saqueo del esquife del asesino acoplado al casco; salto hiperespacial y contemplación del impresionante anillo geométrico de doce soles en miniatura; descenso bajo tormenta en la estación biosférica de Osteth.
+4. **De Boca en Boca (Ep. 226):** Travesía por la selva bio-diseñada; ataque de un leviatán reptiliano colosal mutante de doble mandíbula; esquivas de Benrey, embestida de Kairos y descarga eléctrica de Marloc para abatir a la bestia.
+5. **Mi Pobre Angelito (Ep. 227):** Descenso de un avatar alado del Devorador («ángel de ojos vacíos»); torbellino telecinético de rocas que derriba a Marloc y Benrey; zarpazo necrótico que infecta a A.Xel con una maldición mortal.
+6. **Maldita A.Xel (Ep. 228):** Colapso biotecnológico del chasis de A.Xel; el joven monje androide Charlotte E2 realiza un angustioso ritual espiritual de sanación ki en el lodo con una gema aportada por Marloc, purgando la maldición.
+7. **Granada que Ver (Ep. 229):** Refugio en ruinas ceremoniales kishalee junto a una charca con una rana impasible; Benrey prepara una emboscada con granada de plasma pesada lanzada sobre cultistas de picos guiados por A.Xel como cebo.
+8. **¿Quién es Ustheth? (Ep. 230):** Rescate y adopción de la criatura alada nativa Kiwi mediante diplomacia de barritas; inspección de tres motos gravitatorias; apertura de las puertas kishalee y holograma de la directora Osteth anunciando la cuarentena por los desvaríos de su esposo Eltreth.
+9. **Syfus? Cyrus? Sisyrus? Sisyfo? (Ep. 231):** Incursión en el sector administrativo; enfrentamiento en una oficina en L contra la sanguinaria mercenaria semi-orca Sisyrus Sangre Fría y sus guardias de élite; victoria con la magia y fuego desintegrador de A.Xel.
+10. **¿Es este el fin de A.Xel 42? (Ep. 232):** Descubrimiento de nuevos registros sobre el protocolo de la «Primera Causa»; evasión de lásers defensivos; un androide kishalee preservado despierta y se arrodilla ante A.Xel reconociendo en su chasis la vasija sagrada de Ashera.
+11. **Chicas Pesadas (Ep. 233):** Entrada a un taller repleto de chatarra donde una joven androide rebelde con *Custom Rig* y un ejército de robots llama «mamá» a A.Xel con sarcasmo juvenil; destrucción de las máquinas y acercamiento pacífico de A.Xel.
+12. **Mi Nombre es Jennifer (Ep. 234):** La androide revela que su nombre real es Jennifer («Miseria» era su alias en el culto); reconciliación filial; Charlotte y Kiwi quedan al cuidado de la retaguardia; Benrey transmite el farol del «Martillo del Alba» por megafonía para sembrar el pánico en el mainframe.
+13. **No sé lo que Hicimos el Año Pasado (Ep. 235):** Asalto final al anfiteatro de servidores de Eltreth; conversión cáustica de Marloc fundiendo los núcleos de la IA; caída de las sombras; en la plataforma superior de mando hallan con vida a la legendaria estrella de rock espacial y telépata **Syd Velch**, abriendo el camino hacia la Decimotercera Puerta.
+
+---
+
+### Volumen 19: La Decimotercera Puerta
+*Subtítulo:* **Volumen XIX · La Decimotercera Puerta II: El Duelo de los Androides**  
+*Episodios adaptados:* **236 al 249**  
+*Extensión:* 14 Capítulos + Nota Editorial y Prólogo + Glosario y Personajes (64 páginas en PDF)
+
+#### Sinopsis General:
+Tras rescatar a Syd Velch en el mainframe y confirmar la condición de A.Xel 42 como la legendaria Forja Viviente de Ashera, la tripulación de la *Estrella Errante* cruza el vacío solar hacia la fortaleza acorazada de la Puerta Dos para asegurar el módulo maestro de sincronización antes que Null-9:
+1. **Tiempo de no Velchte (Ep. 236):** Diálogo con el demacrado Syd Velch en las pasarelas; el telépata lee los dolores y traumas de Triel, Marloc y A.Xel; revelación de que Ashera ocultó la Forja Viviente para evitar el exterminio preventivo de los androides; advertencia holográfica de Osteth.
+2. **Tal vez Syd Tal Vez No (Ep. 237):** Triel y Benrey detectan telemetría y lenguaje kishalee en el brazo de Marloc; Syd entrega las claves criptográficas del dialecto de los Doce Soles; comunión de Kairos con la red; partida en motos gravitatorias kishalee hacia la Puerta 2.
+3. **No me Digas las Probabilidades (Ep. 238):** Travesía a gran velocidad por el canal electromagnético entre el primer y segundo sol; aterrizaje en la meseta de basalto de la Puerta 2; hallazgo de restos de robots kishalee destruidos por el culto.
+4. **Emboscada Inesperada (Ep. 239):** Lluvia de plasma y fuego pesado de nidos de ametralladora en el desfiladero de acceso; Kairos despliega deflectores; Benrey coordina el fuego concentrado; A.Xel escala a las pasarelas y Marloc disuelve los soportes de titanio con magia ácida.
+5. **Ley 7600 (Ep. 240):** Asedio de infantes acorazados con escudos balísticos; quejas de Benrey sobre la falta de rampas de accesibilidad kishalee («Ley 7600»); rampa de fuerza rúnica de Marloc; disparo crítico contra Benrey salvado por Kairos y sanado por Charlotte.
+6. **El Día que Marloc Arruinó el Combate (Ep. 241):** Entrada demoledora del General Drech con cañón rotatorio gritando «¡malditos muertos!»; Marloc lanza una desaceleración entrópica (*slow*) que congela la carga de Drech a cámara lenta; fuego concentrado de la tripulación abatiendo al general del culto.
+7. **Maroon 1 (Ep. 242):** Registro de pertrechos de Drech y hallazgo de miles de UPBs manchados con sangre de trabajadores; forzado hidráulico de la esclusa triangular con los cuatro brazos de Kairos; incursión hacia los conductos de servicio y desagüe.
+8. **Terror en el Toilette (Ep. 243):** Inspección de las letrinas y módulos de reciclaje kishalee; una abominación milenaria surge de los pozos de drenaje; combate caótico a quemarropa; abatimiento del monstruo y hallazgo de las cuatro tarjetas criptográficas de colores.
+9. **Nunca Te Dije Que Te Quería (Ep. 244):** Acceso al laboratorio biogénico y cierre automático de cuarentena; liberación de dos depredadores milenarios de seis extremidades; batalla de espaldas a la pared; confesión de afecto de Benrey a Triel; Charlotte y A.Xel destruyen a las bestias.
+10. **Escaneando Ando (Ep. 245):** Reparación de emergencia de los servomotores de Kairos con UPBs; A.Xel se disloca el hombro para cruzar un estrecho conducto de aire y abrir la compuerta exterior; escaneo holográfico del sector y detección de Null-9 en la gran sala.
+11. **Null-9 (Ep. 246):** Cara a cara en la Cámara del Mando Estelar; choque ideológico y teológico entre A.Xel y Null-9 sobre la condición androide y el Devorador; A.Xel desarma a Null y la redime con un abrazo maternal, quebrando su nihilismo.
+12. **¿I.A.hora qué Hacemos? (Ep. 247):** Eltreth se manifiesta por megafonía mofándose de la rendición y activa el protocolo de aniquilación; despliegue masivo de centinelas pesados de asedio; defensa desesperada del pedestal mientras Marloc y Triel aíslan a la IA.
+13. **La Gran Loco-motora que No Pudo (Ep. 248):** Eltreth concentra su código en un colosal monstruo de demolición sobre orugas con cuchillas giratorias («la gran locomotora»); Kairos frena el envite con sus cuatro brazos; Triel purga nitrógeno líquido agrietando el blindaje y A.Xel con Marloc pulverizan el núcleo con un disparo combinado.
+14. **La Treceava Puerta (Ep. 249):** Recuperación del módulo maestro de sincronización; botín de 9.000 UPBs y armas de disrupción; despedida de Null-9 en paz; instalación del módulo en el panel orbital; alineación geométrica de los Doce Soles y apertura monumental de la Treceava Puerta, el vórtice hacia el Devastador Estelar (Cierre definitivo del Libro 5 de Dead Suns).
+
+
+
+
 
 
 
